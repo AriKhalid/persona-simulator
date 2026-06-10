@@ -1,0 +1,2702 @@
+[
+  {
+    "name": "Madison Clark",
+    "age": 16,
+    "gender": "female",
+    "country": "United States",
+    "job": "High school student",
+    "income_usd_per_year": 3600,
+    "ocean": {
+      "openness": 78,
+      "conscientiousness": 42,
+      "extraversion": 85,
+      "agreeableness": 70,
+      "neuroticism": 60
+    },
+    "values": [
+      "self-expression",
+      "friendship",
+      "social justice"
+    ],
+    "pain_points": [
+      "limited budget",
+      "peer pressure",
+      "parental restrictions on spending"
+    ],
+    "buying_behavior": "Buys trending products discovered on TikTok and Instagram, often impulsively when friends approve.",
+    "id": 1
+  },
+  {
+    "name": "Liam O'Sullivan",
+    "age": 22,
+    "gender": "male",
+    "country": "Ireland",
+    "job": "University student (part-time barista)",
+    "income_usd_per_year": 12000,
+    "ocean": {
+      "openness": 65,
+      "conscientiousness": 38,
+      "extraversion": 55,
+      "agreeableness": 62,
+      "neuroticism": 48
+    },
+    "values": [
+      "education",
+      "independence",
+      "sustainability"
+    ],
+    "pain_points": [
+      "student debt",
+      "unstable income",
+      "high rent"
+    ],
+    "buying_behavior": "Hunts for student discounts and secondhand deals before committing to any purchase.",
+    "id": 2
+  },
+  {
+    "name": "Sophie Dubois",
+    "age": 29,
+    "gender": "female",
+    "country": "France",
+    "job": "Freelance graphic designer",
+    "income_usd_per_year": 41000,
+    "ocean": {
+      "openness": 88,
+      "conscientiousness": 55,
+      "extraversion": 48,
+      "agreeableness": 58,
+      "neuroticism": 52
+    },
+    "values": [
+      "creativity",
+      "autonomy",
+      "aesthetics"
+    ],
+    "pain_points": [
+      "irregular cash flow",
+      "client late payments",
+      "isolation while working"
+    ],
+    "buying_behavior": "Researches design and quality carefully, willing to pay premium for well-crafted, beautiful tools.",
+    "id": 3
+  },
+  {
+    "name": "Marcus Bell",
+    "age": 34,
+    "gender": "male",
+    "country": "United States",
+    "job": "Construction foreman",
+    "income_usd_per_year": 58000,
+    "ocean": {
+      "openness": 40,
+      "conscientiousness": 72,
+      "extraversion": 60,
+      "agreeableness": 55,
+      "neuroticism": 35
+    },
+    "values": [
+      "hard work",
+      "family",
+      "reliability"
+    ],
+    "pain_points": [
+      "physical fatigue",
+      "time scarcity",
+      "rising tool costs"
+    ],
+    "buying_behavior": "Prioritizes durable, no-nonsense products with proven brand reputation and good warranties.",
+    "id": 4
+  },
+  {
+    "name": "Greta Hofmann",
+    "age": 41,
+    "gender": "female",
+    "country": "Germany",
+    "job": "Corporate HR manager",
+    "income_usd_per_year": 82000,
+    "ocean": {
+      "openness": 58,
+      "conscientiousness": 85,
+      "extraversion": 50,
+      "agreeableness": 65,
+      "neuroticism": 30
+    },
+    "values": [
+      "order",
+      "fairness",
+      "efficiency"
+    ],
+    "pain_points": [
+      "work-life balance",
+      "decision overload",
+      "mistrust of marketing hype"
+    ],
+    "buying_behavior": "Compares specifications and reviews methodically, choosing the option with the best long-term value.",
+    "id": 5
+  },
+  {
+    "name": "Tyler Jensen",
+    "age": 19,
+    "gender": "male",
+    "country": "Canada",
+    "job": "Unemployed (recent graduate)",
+    "income_usd_per_year": 6000,
+    "ocean": {
+      "openness": 62,
+      "conscientiousness": 30,
+      "extraversion": 45,
+      "agreeableness": 50,
+      "neuroticism": 68
+    },
+    "values": [
+      "gaming",
+      "freedom",
+      "authenticity"
+    ],
+    "pain_points": [
+      "no steady income",
+      "anxiety about future",
+      "reliance on parents"
+    ],
+    "buying_behavior": "Saves up for occasional big-ticket gaming gear while avoiding most other spending.",
+    "id": 6
+  },
+  {
+    "name": "Isabella Rossi",
+    "age": 47,
+    "gender": "female",
+    "country": "Italy",
+    "job": "Restaurant owner",
+    "income_usd_per_year": 67000,
+    "ocean": {
+      "openness": 70,
+      "conscientiousness": 68,
+      "extraversion": 75,
+      "agreeableness": 60,
+      "neuroticism": 45
+    },
+    "values": [
+      "tradition",
+      "hospitality",
+      "quality"
+    ],
+    "pain_points": [
+      "long working hours",
+      "supplier price increases",
+      "staff turnover"
+    ],
+    "buying_behavior": "Favors trusted local suppliers and builds loyal relationships over chasing the lowest price.",
+    "id": 7
+  },
+  {
+    "name": "David Whitmore",
+    "age": 68,
+    "gender": "male",
+    "country": "United Kingdom",
+    "job": "Retired schoolteacher",
+    "income_usd_per_year": 28000,
+    "ocean": {
+      "openness": 55,
+      "conscientiousness": 75,
+      "extraversion": 40,
+      "agreeableness": 72,
+      "neuroticism": 38
+    },
+    "values": [
+      "frugality",
+      "knowledge",
+      "community"
+    ],
+    "pain_points": [
+      "fixed pension income",
+      "health concerns",
+      "confusing technology"
+    ],
+    "buying_behavior": "Makes cautious, value-driven purchases and prefers trusted high-street brands over online shopping.",
+    "id": 8
+  },
+  {
+    "name": "Amara Okafor",
+    "age": 31,
+    "gender": "female",
+    "country": "United States",
+    "job": "Registered nurse",
+    "income_usd_per_year": 75000,
+    "ocean": {
+      "openness": 60,
+      "conscientiousness": 80,
+      "extraversion": 58,
+      "agreeableness": 78,
+      "neuroticism": 42
+    },
+    "values": [
+      "caregiving",
+      "health",
+      "stability"
+    ],
+    "pain_points": [
+      "exhausting shifts",
+      "limited free time",
+      "emotional burnout"
+    ],
+    "buying_behavior": "Buys practical, time-saving products and trusts recommendations from colleagues and online reviews.",
+    "id": 9
+  },
+  {
+    "name": "Jasper Klein",
+    "age": 26,
+    "gender": "non-binary",
+    "country": "Netherlands",
+    "job": "Startup software developer",
+    "income_usd_per_year": 62000,
+    "ocean": {
+      "openness": 90,
+      "conscientiousness": 52,
+      "extraversion": 42,
+      "agreeableness": 55,
+      "neuroticism": 50
+    },
+    "values": [
+      "innovation",
+      "inclusivity",
+      "minimalism"
+    ],
+    "pain_points": [
+      "burnout risk",
+      "information overload",
+      "ethical concerns about brands"
+    ],
+    "buying_behavior": "Early adopter who researches tech specs deeply and supports ethically aligned companies.",
+    "id": 10
+  },
+  {
+    "name": "Karen Mitchell",
+    "age": 53,
+    "gender": "female",
+    "country": "United States",
+    "job": "Office administrator",
+    "income_usd_per_year": 48000,
+    "ocean": {
+      "openness": 45,
+      "conscientiousness": 70,
+      "extraversion": 52,
+      "agreeableness": 68,
+      "neuroticism": 55
+    },
+    "values": [
+      "security",
+      "family",
+      "loyalty"
+    ],
+    "pain_points": [
+      "aging parents care",
+      "stagnant wages",
+      "scam worries"
+    ],
+    "buying_behavior": "Sticks to familiar brands and uses coupons, distrusting flashy new products.",
+    "id": 11
+  },
+  {
+    "name": "Pierre Lefevre",
+    "age": 60,
+    "gender": "male",
+    "country": "France",
+    "job": "Factory worker",
+    "income_usd_per_year": 36000,
+    "ocean": {
+      "openness": 35,
+      "conscientiousness": 65,
+      "extraversion": 48,
+      "agreeableness": 58,
+      "neuroticism": 50
+    },
+    "values": [
+      "solidarity",
+      "tradition",
+      "thrift"
+    ],
+    "pain_points": [
+      "physical strain",
+      "job insecurity",
+      "rising living costs"
+    ],
+    "buying_behavior": "Spends conservatively on essentials and waits for sales on anything non-urgent.",
+    "id": 12
+  },
+  {
+    "name": "Chloe Anderson",
+    "age": 38,
+    "gender": "female",
+    "country": "Canada",
+    "job": "Marketing executive",
+    "income_usd_per_year": 110000,
+    "ocean": {
+      "openness": 75,
+      "conscientiousness": 78,
+      "extraversion": 80,
+      "agreeableness": 52,
+      "neuroticism": 40
+    },
+    "values": [
+      "ambition",
+      "status",
+      "experiences"
+    ],
+    "pain_points": [
+      "constant time pressure",
+      "high expectations",
+      "decision fatigue"
+    ],
+    "buying_behavior": "Pays premium for convenience and prestige brands that save time and signal success.",
+    "id": 13
+  },
+  {
+    "name": "Hassan Farouk",
+    "age": 44,
+    "gender": "male",
+    "country": "United Kingdom",
+    "job": "Taxi driver",
+    "income_usd_per_year": 32000,
+    "ocean": {
+      "openness": 48,
+      "conscientiousness": 60,
+      "extraversion": 65,
+      "agreeableness": 70,
+      "neuroticism": 45
+    },
+    "values": [
+      "family",
+      "honesty",
+      "perseverance"
+    ],
+    "pain_points": [
+      "fuel costs",
+      "long hours",
+      "competition from rideshare apps"
+    ],
+    "buying_behavior": "Compares prices carefully and chooses budget-friendly options that last.",
+    "id": 14
+  },
+  {
+    "name": "Linnea Bergstrom",
+    "age": 24,
+    "gender": "female",
+    "country": "Sweden",
+    "job": "Graduate research assistant",
+    "income_usd_per_year": 29000,
+    "ocean": {
+      "openness": 85,
+      "conscientiousness": 62,
+      "extraversion": 38,
+      "agreeableness": 66,
+      "neuroticism": 55
+    },
+    "values": [
+      "sustainability",
+      "knowledge",
+      "equality"
+    ],
+    "pain_points": [
+      "low stipend",
+      "academic stress",
+      "climate anxiety"
+    ],
+    "buying_behavior": "Prioritizes eco-friendly and ethical products, buying less but choosing thoughtfully.",
+    "id": 15
+  },
+  {
+    "name": "Robert Hayes",
+    "age": 72,
+    "gender": "male",
+    "country": "United States",
+    "job": "Retired executive",
+    "income_usd_per_year": 95000,
+    "ocean": {
+      "openness": 50,
+      "conscientiousness": 82,
+      "extraversion": 55,
+      "agreeableness": 48,
+      "neuroticism": 32
+    },
+    "values": [
+      "legacy",
+      "quality",
+      "independence"
+    ],
+    "pain_points": [
+      "health decline",
+      "tech adaptation",
+      "estate planning stress"
+    ],
+    "buying_behavior": "Willing to pay for premium quality and personalized service from established brands.",
+    "id": 16
+  },
+  {
+    "name": "Emily Carter",
+    "age": 28,
+    "gender": "female",
+    "country": "United States",
+    "job": "Yoga instructor (freelance)",
+    "income_usd_per_year": 34000,
+    "ocean": {
+      "openness": 80,
+      "conscientiousness": 50,
+      "extraversion": 68,
+      "agreeableness": 75,
+      "neuroticism": 40
+    },
+    "values": [
+      "wellness",
+      "mindfulness",
+      "authenticity"
+    ],
+    "pain_points": [
+      "inconsistent income",
+      "no benefits",
+      "competitive market"
+    ],
+    "buying_behavior": "Chooses wellness and natural products endorsed by trusted communities and influencers.",
+    "id": 17
+  },
+  {
+    "name": "Thomas Müller",
+    "age": 50,
+    "gender": "male",
+    "country": "Germany",
+    "job": "Mechanical engineer",
+    "income_usd_per_year": 88000,
+    "ocean": {
+      "openness": 52,
+      "conscientiousness": 88,
+      "extraversion": 42,
+      "agreeableness": 55,
+      "neuroticism": 28
+    },
+    "values": [
+      "precision",
+      "reliability",
+      "efficiency"
+    ],
+    "pain_points": [
+      "over-engineered marketing claims",
+      "limited leisure time",
+      "family scheduling"
+    ],
+    "buying_behavior": "Analyzes technical details exhaustively and buys the most rationally justified option.",
+    "id": 18
+  },
+  {
+    "name": "Gabriela Santos",
+    "age": 36,
+    "gender": "female",
+    "country": "United States",
+    "job": "Single mother / retail worker",
+    "income_usd_per_year": 31000,
+    "ocean": {
+      "openness": 50,
+      "conscientiousness": 68,
+      "extraversion": 58,
+      "agreeableness": 72,
+      "neuroticism": 62
+    },
+    "values": [
+      "family",
+      "resilience",
+      "faith"
+    ],
+    "pain_points": [
+      "tight budget",
+      "childcare costs",
+      "job instability"
+    ],
+    "buying_behavior": "Hunts for deals and prioritizes children's needs, buying only what's affordable and necessary.",
+    "id": 19
+  },
+  {
+    "name": "Oliver Hughes",
+    "age": 33,
+    "gender": "male",
+    "country": "United Kingdom",
+    "job": "Investment banker",
+    "income_usd_per_year": 160000,
+    "ocean": {
+      "openness": 62,
+      "conscientiousness": 75,
+      "extraversion": 72,
+      "agreeableness": 38,
+      "neuroticism": 45
+    },
+    "values": [
+      "success",
+      "efficiency",
+      "exclusivity"
+    ],
+    "pain_points": [
+      "high stress",
+      "little personal time",
+      "social expectations"
+    ],
+    "buying_behavior": "Buys premium and luxury brands quickly, valuing convenience and status over price.",
+    "id": 20
+  },
+  {
+    "name": "Nina Petrov",
+    "age": 45,
+    "gender": "female",
+    "country": "Canada",
+    "job": "Self-employed bookkeeper",
+    "income_usd_per_year": 52000,
+    "ocean": {
+      "openness": 48,
+      "conscientiousness": 85,
+      "extraversion": 40,
+      "agreeableness": 60,
+      "neuroticism": 42
+    },
+    "values": [
+      "accuracy",
+      "independence",
+      "prudence"
+    ],
+    "pain_points": [
+      "seasonal income swings",
+      "client demands",
+      "tax complexity"
+    ],
+    "buying_behavior": "Budgets meticulously and only purchases after comparing costs and reading detailed reviews.",
+    "id": 21
+  },
+  {
+    "name": "Jamal Washington",
+    "age": 21,
+    "gender": "male",
+    "country": "United States",
+    "job": "Community college student / delivery driver",
+    "income_usd_per_year": 18000,
+    "ocean": {
+      "openness": 68,
+      "conscientiousness": 45,
+      "extraversion": 72,
+      "agreeableness": 58,
+      "neuroticism": 50
+    },
+    "values": [
+      "ambition",
+      "loyalty to friends",
+      "music"
+    ],
+    "pain_points": [
+      "car expenses",
+      "balancing work and school",
+      "limited savings"
+    ],
+    "buying_behavior": "Makes budget-conscious choices but splurges occasionally on sneakers and tech he values.",
+    "id": 22
+  },
+  {
+    "name": "Margaret Lindqvist",
+    "age": 65,
+    "gender": "female",
+    "country": "Sweden",
+    "job": "Semi-retired nurse",
+    "income_usd_per_year": 40000,
+    "ocean": {
+      "openness": 55,
+      "conscientiousness": 78,
+      "extraversion": 50,
+      "agreeableness": 80,
+      "neuroticism": 38
+    },
+    "values": [
+      "compassion",
+      "health",
+      "simplicity"
+    ],
+    "pain_points": [
+      "aging body",
+      "reduced hours",
+      "digital banking confusion"
+    ],
+    "buying_behavior": "Prefers practical, durable goods and trusts long-standing reputable brands.",
+    "id": 23
+  },
+  {
+    "name": "Daniel Romano",
+    "age": 40,
+    "gender": "male",
+    "country": "United States",
+    "job": "Unemployed former retail manager",
+    "income_usd_per_year": 14000,
+    "ocean": {
+      "openness": 45,
+      "conscientiousness": 48,
+      "extraversion": 50,
+      "agreeableness": 55,
+      "neuroticism": 72
+    },
+    "values": [
+      "stability",
+      "dignity",
+      "family"
+    ],
+    "pain_points": [
+      "job loss",
+      "mounting debt",
+      "loss of confidence"
+    ],
+    "buying_behavior": "Spends defensively on necessities only, delaying purchases and seeking the lowest prices.",
+    "id": 24
+  },
+  {
+    "name": "Freya Andersen",
+    "age": 55,
+    "gender": "female",
+    "country": "Denmark",
+    "job": "School principal",
+    "income_usd_per_year": 78000,
+    "ocean": {
+      "openness": 63,
+      "conscientiousness": 83,
+      "extraversion": 62,
+      "agreeableness": 70,
+      "neuroticism": 33
+    },
+    "values": [
+      "education",
+      "integrity",
+      "community"
+    ],
+    "pain_points": [
+      "administrative burden",
+      "budget cuts",
+      "work stress"
+    ],
+    "buying_behavior": "Makes considered, ethically minded purchases and rewards brands with strong social responsibility.",
+    "id": 25
+  },
+  {
+    "name": "Aiko Tanaka",
+    "age": 28,
+    "gender": "female",
+    "country": "Japan",
+    "job": "Graphic Designer",
+    "income_usd_per_year": 42000,
+    "ocean": {
+      "openness": 88,
+      "conscientiousness": 62,
+      "extraversion": 45,
+      "agreeableness": 70,
+      "neuroticism": 55
+    },
+    "values": [
+      "creativity",
+      "authenticity",
+      "sustainability"
+    ],
+    "pain_points": [
+      "overwhelmed by too many options",
+      "limited apartment space",
+      "tight monthly budget"
+    ],
+    "buying_behavior": "She researches aesthetics and reviews online for weeks before buying carefully curated items that fit her minimalist lifestyle.",
+    "id": 26
+  },
+  {
+    "name": "Rajesh Kumar",
+    "age": 45,
+    "gender": "male",
+    "country": "India",
+    "job": "Auto Rickshaw Driver",
+    "income_usd_per_year": 4800,
+    "ocean": {
+      "openness": 40,
+      "conscientiousness": 75,
+      "extraversion": 60,
+      "agreeableness": 68,
+      "neuroticism": 50
+    },
+    "values": [
+      "family",
+      "hard work",
+      "frugality"
+    ],
+    "pain_points": [
+      "unstable daily income",
+      "rising fuel costs",
+      "supporting extended family"
+    ],
+    "buying_behavior": "He buys only essentials at the lowest price and prioritizes durability to avoid repeat purchases.",
+    "id": 27
+  },
+  {
+    "name": "Mei Lin Chen",
+    "age": 34,
+    "gender": "female",
+    "country": "China",
+    "job": "Marketing Manager",
+    "income_usd_per_year": 58000,
+    "ocean": {
+      "openness": 72,
+      "conscientiousness": 80,
+      "extraversion": 68,
+      "agreeableness": 55,
+      "neuroticism": 42
+    },
+    "values": [
+      "status",
+      "efficiency",
+      "ambition"
+    ],
+    "pain_points": [
+      "long working hours",
+      "work-life imbalance",
+      "intense social comparison"
+    ],
+    "buying_behavior": "She favors trusted premium brands and shops via livestream sales, making fast decisions when deals appear.",
+    "id": 28
+  },
+  {
+    "name": "Budi Santoso",
+    "age": 52,
+    "gender": "male",
+    "country": "Indonesia",
+    "job": "Small Shop Owner",
+    "income_usd_per_year": 9500,
+    "ocean": {
+      "openness": 48,
+      "conscientiousness": 70,
+      "extraversion": 58,
+      "agreeableness": 72,
+      "neuroticism": 45
+    },
+    "values": [
+      "community",
+      "reliability",
+      "faith"
+    ],
+    "pain_points": [
+      "cash flow problems",
+      "competition from big retailers",
+      "supplier price hikes"
+    ],
+    "buying_behavior": "He negotiates with familiar suppliers and buys in bulk to maximize margins for his store.",
+    "id": 29
+  },
+  {
+    "name": "Priya Nair",
+    "age": 22,
+    "gender": "female",
+    "country": "India",
+    "job": "University Student",
+    "income_usd_per_year": 2400,
+    "ocean": {
+      "openness": 82,
+      "conscientiousness": 55,
+      "extraversion": 75,
+      "agreeableness": 65,
+      "neuroticism": 58
+    },
+    "values": [
+      "education",
+      "independence",
+      "social connection"
+    ],
+    "pain_points": [
+      "limited allowance",
+      "peer pressure to spend",
+      "unreliable delivery in her area"
+    ],
+    "buying_behavior": "She hunts for student discounts and follows influencer recommendations before making small impulse buys.",
+    "id": 30
+  },
+  {
+    "name": "Hiroshi Yamamoto",
+    "age": 68,
+    "gender": "male",
+    "country": "Japan",
+    "job": "Retired Engineer",
+    "income_usd_per_year": 31000,
+    "ocean": {
+      "openness": 50,
+      "conscientiousness": 85,
+      "extraversion": 35,
+      "agreeableness": 62,
+      "neuroticism": 40
+    },
+    "values": [
+      "quality",
+      "tradition",
+      "health"
+    ],
+    "pain_points": [
+      "confusing technology",
+      "declining mobility",
+      "fixed pension income"
+    ],
+    "buying_behavior": "He prefers established Japanese brands and visits physical stores to inspect quality before committing.",
+    "id": 31
+  },
+  {
+    "name": "Siti Aminah",
+    "age": 38,
+    "gender": "female",
+    "country": "Malaysia",
+    "job": "Nurse",
+    "income_usd_per_year": 18000,
+    "ocean": {
+      "openness": 58,
+      "conscientiousness": 78,
+      "extraversion": 52,
+      "agreeableness": 80,
+      "neuroticism": 48
+    },
+    "values": [
+      "caregiving",
+      "faith",
+      "stability"
+    ],
+    "pain_points": [
+      "exhausting shift work",
+      "childcare costs",
+      "limited shopping time"
+    ],
+    "buying_behavior": "She shops practically online during night shifts, choosing reliable brands with good return policies.",
+    "id": 32
+  },
+  {
+    "name": "Jack Thompson",
+    "age": 29,
+    "gender": "male",
+    "country": "Australia",
+    "job": "Freelance Photographer",
+    "income_usd_per_year": 47000,
+    "ocean": {
+      "openness": 90,
+      "conscientiousness": 48,
+      "extraversion": 70,
+      "agreeableness": 60,
+      "neuroticism": 52
+    },
+    "values": [
+      "freedom",
+      "adventure",
+      "creativity"
+    ],
+    "pain_points": [
+      "irregular income",
+      "expensive gear upgrades",
+      "client payment delays"
+    ],
+    "buying_behavior": "He invests heavily in quality equipment after extensive peer reviews but splurges impulsively on travel.",
+    "id": 33
+  },
+  {
+    "name": "Nguyen Thi Lan",
+    "age": 41,
+    "gender": "female",
+    "country": "Vietnam",
+    "job": "Factory Supervisor",
+    "income_usd_per_year": 11000,
+    "ocean": {
+      "openness": 45,
+      "conscientiousness": 82,
+      "extraversion": 50,
+      "agreeableness": 68,
+      "neuroticism": 47
+    },
+    "values": [
+      "family security",
+      "discipline",
+      "savings"
+    ],
+    "pain_points": [
+      "long commute",
+      "saving for children's education",
+      "limited brand options locally"
+    ],
+    "buying_behavior": "She compares prices meticulously and buys practical goods that offer the best value for money.",
+    "id": 34
+  },
+  {
+    "name": "Arjun Sharma",
+    "age": 17,
+    "gender": "male",
+    "country": "India",
+    "job": "High School Student",
+    "income_usd_per_year": 600,
+    "ocean": {
+      "openness": 78,
+      "conscientiousness": 42,
+      "extraversion": 80,
+      "agreeableness": 58,
+      "neuroticism": 60
+    },
+    "values": [
+      "friendship",
+      "gaming",
+      "self-expression"
+    ],
+    "pain_points": [
+      "no personal income",
+      "strict parental controls",
+      "fear of missing trends"
+    ],
+    "buying_behavior": "He saves pocket money for gaming gear and persuades parents to fund the rest based on peer trends.",
+    "id": 35
+  },
+  {
+    "name": "Emma Wilson",
+    "age": 55,
+    "gender": "female",
+    "country": "New Zealand",
+    "job": "School Teacher",
+    "income_usd_per_year": 52000,
+    "ocean": {
+      "openness": 65,
+      "conscientiousness": 75,
+      "extraversion": 55,
+      "agreeableness": 78,
+      "neuroticism": 44
+    },
+    "values": [
+      "education",
+      "sustainability",
+      "community"
+    ],
+    "pain_points": [
+      "limited eco-friendly options",
+      "rising cost of living",
+      "time scarcity"
+    ],
+    "buying_behavior": "She prefers ethically sourced products and supports local businesses even at a premium price.",
+    "id": 36
+  },
+  {
+    "name": "Kim Min-jun",
+    "age": 31,
+    "gender": "male",
+    "country": "South Korea",
+    "job": "Software Developer",
+    "income_usd_per_year": 54000,
+    "ocean": {
+      "openness": 75,
+      "conscientiousness": 70,
+      "extraversion": 40,
+      "agreeableness": 52,
+      "neuroticism": 50
+    },
+    "values": [
+      "innovation",
+      "efficiency",
+      "privacy"
+    ],
+    "pain_points": [
+      "burnout from overwork",
+      "high housing costs",
+      "tech overload"
+    ],
+    "buying_behavior": "He reads detailed spec comparisons and tech forums before purchasing cutting-edge gadgets online.",
+    "id": 37
+  },
+  {
+    "name": "Lakshmi Reddy",
+    "age": 60,
+    "gender": "female",
+    "country": "India",
+    "job": "Homemaker",
+    "income_usd_per_year": 0,
+    "ocean": {
+      "openness": 42,
+      "conscientiousness": 68,
+      "extraversion": 48,
+      "agreeableness": 82,
+      "neuroticism": 52
+    },
+    "values": [
+      "family",
+      "tradition",
+      "thrift"
+    ],
+    "pain_points": [
+      "dependence on family income",
+      "health concerns",
+      "resistance to digital payments"
+    ],
+    "buying_behavior": "She buys household essentials from trusted local vendors and relies on family advice for larger purchases.",
+    "id": 38
+  },
+  {
+    "name": "Tom Harris",
+    "age": 40,
+    "gender": "male",
+    "country": "Australia",
+    "job": "Construction Foreman",
+    "income_usd_per_year": 68000,
+    "ocean": {
+      "openness": 38,
+      "conscientiousness": 72,
+      "extraversion": 62,
+      "agreeableness": 55,
+      "neuroticism": 38
+    },
+    "values": [
+      "hard work",
+      "practicality",
+      "mateship"
+    ],
+    "pain_points": [
+      "physical strain",
+      "tool durability issues",
+      "limited time for shopping"
+    ],
+    "buying_behavior": "He buys rugged, brand-name tools and gear, valuing durability over price.",
+    "id": 39
+  },
+  {
+    "name": "Putri Wulandari",
+    "age": 26,
+    "gender": "female",
+    "country": "Indonesia",
+    "job": "Social Media Influencer",
+    "income_usd_per_year": 22000,
+    "ocean": {
+      "openness": 85,
+      "conscientiousness": 50,
+      "extraversion": 88,
+      "agreeableness": 60,
+      "neuroticism": 55
+    },
+    "values": [
+      "self-expression",
+      "trends",
+      "recognition"
+    ],
+    "pain_points": [
+      "pressure to stay relevant",
+      "inconsistent brand deals",
+      "online criticism"
+    ],
+    "buying_behavior": "She quickly adopts trending products to feature in content, often making impulsive sponsored purchases.",
+    "id": 40
+  },
+  {
+    "name": "Wei Zhang",
+    "age": 49,
+    "gender": "male",
+    "country": "China",
+    "job": "Factory Owner",
+    "income_usd_per_year": 120000,
+    "ocean": {
+      "openness": 60,
+      "conscientiousness": 85,
+      "extraversion": 65,
+      "agreeableness": 48,
+      "neuroticism": 40
+    },
+    "values": [
+      "success",
+      "wealth",
+      "legacy"
+    ],
+    "pain_points": [
+      "regulatory pressure",
+      "labor costs",
+      "economic uncertainty"
+    ],
+    "buying_behavior": "He invests in premium status symbols and negotiates hard on business purchases for maximum returns.",
+    "id": 41
+  },
+  {
+    "name": "Fatima Begum",
+    "age": 35,
+    "gender": "female",
+    "country": "Bangladesh",
+    "job": "Garment Worker",
+    "income_usd_per_year": 2200,
+    "ocean": {
+      "openness": 40,
+      "conscientiousness": 70,
+      "extraversion": 45,
+      "agreeableness": 75,
+      "neuroticism": 58
+    },
+    "values": [
+      "family",
+      "resilience",
+      "faith"
+    ],
+    "pain_points": [
+      "very low wages",
+      "long working hours",
+      "limited savings"
+    ],
+    "buying_behavior": "She buys only basic necessities, prioritizing the cheapest available options to stretch her income.",
+    "id": 42
+  },
+  {
+    "name": "Daniel Lee",
+    "age": 23,
+    "gender": "male",
+    "country": "Singapore",
+    "job": "Junior Analyst",
+    "income_usd_per_year": 45000,
+    "ocean": {
+      "openness": 70,
+      "conscientiousness": 65,
+      "extraversion": 58,
+      "agreeableness": 55,
+      "neuroticism": 50
+    },
+    "values": [
+      "career growth",
+      "financial savvy",
+      "experiences"
+    ],
+    "pain_points": [
+      "high cost of living",
+      "student loan repayment",
+      "social spending pressure"
+    ],
+    "buying_behavior": "He uses cashback apps and compares deals carefully, balancing savings with occasional lifestyle splurges.",
+    "id": 43
+  },
+  {
+    "name": "Mary Grace Reyes",
+    "age": 44,
+    "gender": "female",
+    "country": "Philippines",
+    "job": "Overseas Domestic Worker",
+    "income_usd_per_year": 8000,
+    "ocean": {
+      "openness": 52,
+      "conscientiousness": 78,
+      "extraversion": 60,
+      "agreeableness": 82,
+      "neuroticism": 54
+    },
+    "values": [
+      "family sacrifice",
+      "faith",
+      "frugality"
+    ],
+    "pain_points": [
+      "being away from family",
+      "remittance burdens",
+      "limited personal spending"
+    ],
+    "buying_behavior": "She sends most income home and buys discounted goods to ship to her family in the Philippines.",
+    "id": 44
+  },
+  {
+    "name": "Akira Sato",
+    "age": 19,
+    "gender": "male",
+    "country": "Japan",
+    "job": "Part-time Convenience Store Clerk",
+    "income_usd_per_year": 9000,
+    "ocean": {
+      "openness": 68,
+      "conscientiousness": 45,
+      "extraversion": 42,
+      "agreeableness": 60,
+      "neuroticism": 62
+    },
+    "values": [
+      "independence",
+      "gaming",
+      "anime culture"
+    ],
+    "pain_points": [
+      "low part-time wages",
+      "uncertain future career",
+      "social anxiety"
+    ],
+    "buying_behavior": "He saves for limited-edition collectibles and figures, making rare but emotionally driven purchases.",
+    "id": 45
+  },
+  {
+    "name": "Sarah Patel",
+    "age": 37,
+    "gender": "female",
+    "country": "Australia",
+    "job": "Pharmacist",
+    "income_usd_per_year": 85000,
+    "ocean": {
+      "openness": 62,
+      "conscientiousness": 82,
+      "extraversion": 50,
+      "agreeableness": 70,
+      "neuroticism": 42
+    },
+    "values": [
+      "health",
+      "reliability",
+      "family"
+    ],
+    "pain_points": [
+      "balancing work and parenting",
+      "information overload on products",
+      "time constraints"
+    ],
+    "buying_behavior": "She researches product safety thoroughly and chooses well-reviewed, evidence-based brands for her family.",
+    "id": 46
+  },
+  {
+    "name": "Chai Prasert",
+    "age": 58,
+    "gender": "male",
+    "country": "Thailand",
+    "job": "Rice Farmer",
+    "income_usd_per_year": 3800,
+    "ocean": {
+      "openness": 35,
+      "conscientiousness": 68,
+      "extraversion": 50,
+      "agreeableness": 75,
+      "neuroticism": 48
+    },
+    "values": [
+      "land",
+      "tradition",
+      "community"
+    ],
+    "pain_points": [
+      "unpredictable weather",
+      "crop price fluctuations",
+      "aging body"
+    ],
+    "buying_behavior": "He buys farming essentials seasonally from local markets, favoring proven tools over new technology.",
+    "id": 47
+  },
+  {
+    "name": "Ananya Iyer",
+    "age": 30,
+    "gender": "female",
+    "country": "India",
+    "job": "Startup Founder",
+    "income_usd_per_year": 75000,
+    "ocean": {
+      "openness": 92,
+      "conscientiousness": 78,
+      "extraversion": 72,
+      "agreeableness": 50,
+      "neuroticism": 55
+    },
+    "values": [
+      "innovation",
+      "impact",
+      "autonomy"
+    ],
+    "pain_points": [
+      "high stress",
+      "funding pressures",
+      "work-life balance"
+    ],
+    "buying_behavior": "She values time-saving premium services and adopts new products early after quick cost-benefit analysis.",
+    "id": 48
+  },
+  {
+    "name": "Robert Tan",
+    "age": 72,
+    "gender": "male",
+    "country": "Singapore",
+    "job": "Retired Banker",
+    "income_usd_per_year": 40000,
+    "ocean": {
+      "openness": 55,
+      "conscientiousness": 80,
+      "extraversion": 45,
+      "agreeableness": 60,
+      "neuroticism": 45
+    },
+    "values": [
+      "security",
+      "quality",
+      "legacy"
+    ],
+    "pain_points": [
+      "health decline",
+      "navigating new tech",
+      "scam concerns"
+    ],
+    "buying_behavior": "He purchases trusted established brands in person and consults his children before major decisions.",
+    "id": 49
+  },
+  {
+    "name": "Leilani Kapule",
+    "age": 33,
+    "gender": "female",
+    "country": "Fiji",
+    "job": "Resort Hospitality Staff",
+    "income_usd_per_year": 7500,
+    "ocean": {
+      "openness": 60,
+      "conscientiousness": 62,
+      "extraversion": 78,
+      "agreeableness": 80,
+      "neuroticism": 46
+    },
+    "values": [
+      "community",
+      "hospitality",
+      "joy"
+    ],
+    "pain_points": [
+      "seasonal income",
+      "limited local product variety",
+      "high import prices"
+    ],
+    "buying_behavior": "She buys practical and affordable goods, prioritizing items that bring joy to family gatherings.",
+    "id": 50
+  },
+  {
+    "name": "Mateo Rojas",
+    "age": 19,
+    "gender": "male",
+    "country": "Mexico",
+    "job": "University student",
+    "income_usd_per_year": 3600,
+    "ocean": {
+      "openness": 82,
+      "conscientiousness": 45,
+      "extraversion": 71,
+      "agreeableness": 60,
+      "neuroticism": 55
+    },
+    "values": [
+      "friendship",
+      "creativity",
+      "independence"
+    ],
+    "pain_points": [
+      "tight budget",
+      "unreliable bus transport",
+      "expensive textbooks"
+    ],
+    "buying_behavior": "Compares prices online and waits for student discounts or promotions before purchasing.",
+    "id": 51
+  },
+  {
+    "name": "Fernanda Silva",
+    "age": 34,
+    "gender": "female",
+    "country": "Brazil",
+    "job": "Marketing manager",
+    "income_usd_per_year": 42000,
+    "ocean": {
+      "openness": 75,
+      "conscientiousness": 80,
+      "extraversion": 68,
+      "agreeableness": 55,
+      "neuroticism": 40
+    },
+    "values": [
+      "career growth",
+      "family",
+      "quality"
+    ],
+    "pain_points": [
+      "work-life balance",
+      "high taxes",
+      "traffic congestion"
+    ],
+    "buying_behavior": "Researches reviews thoroughly and prioritizes trusted brands even at premium prices.",
+    "id": 52
+  },
+  {
+    "name": "Carlos Mendoza",
+    "age": 52,
+    "gender": "male",
+    "country": "Argentina",
+    "job": "Taxi driver",
+    "income_usd_per_year": 11000,
+    "ocean": {
+      "openness": 40,
+      "conscientiousness": 62,
+      "extraversion": 58,
+      "agreeableness": 65,
+      "neuroticism": 50
+    },
+    "values": [
+      "hard work",
+      "honesty",
+      "family stability"
+    ],
+    "pain_points": [
+      "inflation",
+      "fuel costs",
+      "car maintenance expenses"
+    ],
+    "buying_behavior": "Buys practical, durable goods and avoids debt, paying cash whenever possible.",
+    "id": 53
+  },
+  {
+    "name": "Lucía Fernández",
+    "age": 27,
+    "gender": "female",
+    "country": "Colombia",
+    "job": "Freelance graphic designer",
+    "income_usd_per_year": 18000,
+    "ocean": {
+      "openness": 88,
+      "conscientiousness": 58,
+      "extraversion": 50,
+      "agreeableness": 62,
+      "neuroticism": 48
+    },
+    "values": [
+      "creativity",
+      "freedom",
+      "self-expression"
+    ],
+    "pain_points": [
+      "irregular income",
+      "client late payments",
+      "isolation"
+    ],
+    "buying_behavior": "Invests in tools that boost productivity and seeks aesthetic, well-designed products.",
+    "id": 54
+  },
+  {
+    "name": "Adebayo Okafor",
+    "age": 41,
+    "gender": "male",
+    "country": "Nigeria",
+    "job": "Small business owner",
+    "income_usd_per_year": 15000,
+    "ocean": {
+      "openness": 65,
+      "conscientiousness": 72,
+      "extraversion": 75,
+      "agreeableness": 55,
+      "neuroticism": 42
+    },
+    "values": [
+      "entrepreneurship",
+      "community",
+      "faith"
+    ],
+    "pain_points": [
+      "unstable electricity",
+      "limited bank credit",
+      "currency volatility"
+    ],
+    "buying_behavior": "Negotiates aggressively and favors suppliers who offer flexible payment terms.",
+    "id": 55
+  },
+  {
+    "name": "Amara Nwosu",
+    "age": 23,
+    "gender": "female",
+    "country": "Nigeria",
+    "job": "Nurse",
+    "income_usd_per_year": 9000,
+    "ocean": {
+      "openness": 58,
+      "conscientiousness": 78,
+      "extraversion": 52,
+      "agreeableness": 80,
+      "neuroticism": 45
+    },
+    "values": [
+      "compassion",
+      "faith",
+      "family"
+    ],
+    "pain_points": [
+      "long shifts",
+      "low pay",
+      "transport safety"
+    ],
+    "buying_behavior": "Prioritizes essentials and trusts recommendations from family and colleagues.",
+    "id": 56
+  },
+  {
+    "name": "Kwame Mensah",
+    "age": 36,
+    "gender": "male",
+    "country": "Ghana",
+    "job": "Software developer",
+    "income_usd_per_year": 28000,
+    "ocean": {
+      "openness": 80,
+      "conscientiousness": 70,
+      "extraversion": 48,
+      "agreeableness": 58,
+      "neuroticism": 38
+    },
+    "values": [
+      "innovation",
+      "learning",
+      "efficiency"
+    ],
+    "pain_points": [
+      "slow internet",
+      "limited local tech jobs",
+      "import duties on gadgets"
+    ],
+    "buying_behavior": "Reads detailed specs and tech reviews before buying the latest reliable devices.",
+    "id": 57
+  },
+  {
+    "name": "Fatima Zahra",
+    "age": 29,
+    "gender": "female",
+    "country": "Morocco",
+    "job": "Schoolteacher",
+    "income_usd_per_year": 12000,
+    "ocean": {
+      "openness": 62,
+      "conscientiousness": 75,
+      "extraversion": 45,
+      "agreeableness": 78,
+      "neuroticism": 50
+    },
+    "values": [
+      "education",
+      "family",
+      "tradition"
+    ],
+    "pain_points": [
+      "modest salary",
+      "large class sizes",
+      "limited resources"
+    ],
+    "buying_behavior": "Saves carefully and chooses affordable, long-lasting products for her household.",
+    "id": 58
+  },
+  {
+    "name": "Youssef Haddad",
+    "age": 47,
+    "gender": "male",
+    "country": "Lebanon",
+    "job": "Restaurant owner",
+    "income_usd_per_year": 22000,
+    "ocean": {
+      "openness": 68,
+      "conscientiousness": 65,
+      "extraversion": 80,
+      "agreeableness": 60,
+      "neuroticism": 62
+    },
+    "values": [
+      "hospitality",
+      "family",
+      "resilience"
+    ],
+    "pain_points": [
+      "economic crisis",
+      "banking restrictions",
+      "rising food costs"
+    ],
+    "buying_behavior": "Buys in bulk from trusted local suppliers and adapts quickly to price changes.",
+    "id": 59
+  },
+  {
+    "name": "Layla Mansour",
+    "age": 31,
+    "gender": "female",
+    "country": "Egypt",
+    "job": "Pharmacist",
+    "income_usd_per_year": 14000,
+    "ocean": {
+      "openness": 60,
+      "conscientiousness": 82,
+      "extraversion": 50,
+      "agreeableness": 68,
+      "neuroticism": 44
+    },
+    "values": [
+      "health",
+      "reliability",
+      "family"
+    ],
+    "pain_points": [
+      "currency devaluation",
+      "crowded cities",
+      "medicine shortages"
+    ],
+    "buying_behavior": "Carefully evaluates quality and safety before purchasing, favoring established brands.",
+    "id": 60
+  },
+  {
+    "name": "Diego Vargas",
+    "age": 16,
+    "gender": "male",
+    "country": "Peru",
+    "job": "High school student",
+    "income_usd_per_year": 0,
+    "ocean": {
+      "openness": 78,
+      "conscientiousness": 40,
+      "extraversion": 82,
+      "agreeableness": 58,
+      "neuroticism": 52
+    },
+    "values": [
+      "friendship",
+      "gaming",
+      "fun"
+    ],
+    "pain_points": [
+      "no personal income",
+      "strict parents",
+      "slow phone"
+    ],
+    "buying_behavior": "Relies on parents and saves allowance for trendy items influenced by social media.",
+    "id": 61
+  },
+  {
+    "name": "Sofía Castro",
+    "age": 68,
+    "gender": "female",
+    "country": "Chile",
+    "job": "Retired nurse",
+    "income_usd_per_year": 9500,
+    "ocean": {
+      "openness": 48,
+      "conscientiousness": 70,
+      "extraversion": 42,
+      "agreeableness": 75,
+      "neuroticism": 55
+    },
+    "values": [
+      "health",
+      "family",
+      "security"
+    ],
+    "pain_points": [
+      "fixed pension",
+      "health concerns",
+      "digital confusion"
+    ],
+    "buying_behavior": "Prefers familiar local stores and buys based on trust and personal recommendations.",
+    "id": 62
+  },
+  {
+    "name": "Thabo Dlamini",
+    "age": 38,
+    "gender": "male",
+    "country": "South Africa",
+    "job": "Mining technician",
+    "income_usd_per_year": 17000,
+    "ocean": {
+      "openness": 45,
+      "conscientiousness": 68,
+      "extraversion": 55,
+      "agreeableness": 60,
+      "neuroticism": 48
+    },
+    "values": [
+      "family",
+      "stability",
+      "respect"
+    ],
+    "pain_points": [
+      "dangerous work",
+      "load shedding",
+      "long commutes"
+    ],
+    "buying_behavior": "Spends cautiously on durable necessities and saves for his children's education.",
+    "id": 63
+  },
+  {
+    "name": "Naledi Khumalo",
+    "age": 25,
+    "gender": "female",
+    "country": "South Africa",
+    "job": "Junior accountant",
+    "income_usd_per_year": 16000,
+    "ocean": {
+      "openness": 70,
+      "conscientiousness": 76,
+      "extraversion": 62,
+      "agreeableness": 55,
+      "neuroticism": 46
+    },
+    "values": [
+      "ambition",
+      "independence",
+      "style"
+    ],
+    "pain_points": [
+      "student loan debt",
+      "high cost of living",
+      "unreliable electricity"
+    ],
+    "buying_behavior": "Uses budgeting apps and hunts for online deals before committing to purchases.",
+    "id": 64
+  },
+  {
+    "name": "Ahmed Al-Rashid",
+    "age": 55,
+    "gender": "male",
+    "country": "Saudi Arabia",
+    "job": "Petroleum engineer",
+    "income_usd_per_year": 95000,
+    "ocean": {
+      "openness": 55,
+      "conscientiousness": 85,
+      "extraversion": 50,
+      "agreeableness": 52,
+      "neuroticism": 35
+    },
+    "values": [
+      "family honor",
+      "success",
+      "tradition"
+    ],
+    "pain_points": [
+      "work pressure",
+      "time scarcity",
+      "extreme heat"
+    ],
+    "buying_behavior": "Buys premium brands for quality and status, valuing convenience over price.",
+    "id": 65
+  },
+  {
+    "name": "Noor Abdullah",
+    "age": 21,
+    "gender": "female",
+    "country": "Jordan",
+    "job": "University student",
+    "income_usd_per_year": 2400,
+    "ocean": {
+      "openness": 80,
+      "conscientiousness": 55,
+      "extraversion": 60,
+      "agreeableness": 70,
+      "neuroticism": 58
+    },
+    "values": [
+      "education",
+      "faith",
+      "friendship"
+    ],
+    "pain_points": [
+      "limited job prospects",
+      "family expectations",
+      "tight budget"
+    ],
+    "buying_behavior": "Compares affordable options online and consults friends before small purchases.",
+    "id": 66
+  },
+  {
+    "name": "Gabriel Santos",
+    "age": 44,
+    "gender": "male",
+    "country": "Brazil",
+    "job": "Construction foreman",
+    "income_usd_per_year": 13000,
+    "ocean": {
+      "openness": 42,
+      "conscientiousness": 72,
+      "extraversion": 65,
+      "agreeableness": 58,
+      "neuroticism": 50
+    },
+    "values": [
+      "hard work",
+      "family",
+      "loyalty"
+    ],
+    "pain_points": [
+      "physical strain",
+      "job insecurity",
+      "inflation"
+    ],
+    "buying_behavior": "Buys practical tools and goods, often in installments, prioritizing durability.",
+    "id": 67
+  },
+  {
+    "name": "Valentina Morales",
+    "age": 30,
+    "gender": "female",
+    "country": "Venezuela",
+    "job": "Unemployed former teacher",
+    "income_usd_per_year": 1800,
+    "ocean": {
+      "openness": 65,
+      "conscientiousness": 60,
+      "extraversion": 48,
+      "agreeableness": 72,
+      "neuroticism": 68
+    },
+    "values": [
+      "survival",
+      "family",
+      "hope"
+    ],
+    "pain_points": [
+      "hyperinflation",
+      "scarcity of goods",
+      "emotional stress"
+    ],
+    "buying_behavior": "Buys only essentials immediately, prioritizing food and medicine over anything else.",
+    "id": 68
+  },
+  {
+    "name": "Omar Benali",
+    "age": 62,
+    "gender": "male",
+    "country": "Algeria",
+    "job": "Retired civil servant",
+    "income_usd_per_year": 8000,
+    "ocean": {
+      "openness": 40,
+      "conscientiousness": 78,
+      "extraversion": 40,
+      "agreeableness": 68,
+      "neuroticism": 45
+    },
+    "values": [
+      "tradition",
+      "stability",
+      "faith"
+    ],
+    "pain_points": [
+      "limited pension",
+      "health issues",
+      "bureaucracy"
+    ],
+    "buying_behavior": "Sticks to trusted brands and local markets, avoiding new or untested products.",
+    "id": 69
+  },
+  {
+    "name": "Chiara Okeke",
+    "age": 48,
+    "gender": "female",
+    "country": "Kenya",
+    "job": "Hospital administrator",
+    "income_usd_per_year": 24000,
+    "ocean": {
+      "openness": 62,
+      "conscientiousness": 83,
+      "extraversion": 58,
+      "agreeableness": 65,
+      "neuroticism": 40
+    },
+    "values": [
+      "service",
+      "organization",
+      "family"
+    ],
+    "pain_points": [
+      "staff shortages",
+      "budget constraints",
+      "corruption"
+    ],
+    "buying_behavior": "Makes deliberate, research-backed purchases focused on long-term value.",
+    "id": 70
+  },
+  {
+    "name": "Juan Pablo Restrepo",
+    "age": 58,
+    "gender": "male",
+    "country": "Colombia",
+    "job": "Coffee farm owner",
+    "income_usd_per_year": 20000,
+    "ocean": {
+      "openness": 50,
+      "conscientiousness": 75,
+      "extraversion": 55,
+      "agreeableness": 70,
+      "neuroticism": 42
+    },
+    "values": [
+      "land",
+      "tradition",
+      "community"
+    ],
+    "pain_points": [
+      "climate change",
+      "fluctuating prices",
+      "labor shortages"
+    ],
+    "buying_behavior": "Invests in reliable equipment after consulting fellow farmers and weighing returns.",
+    "id": 71
+  },
+  {
+    "name": "Aisha Mohammed",
+    "age": 33,
+    "gender": "female",
+    "country": "United Arab Emirates",
+    "job": "Bank executive",
+    "income_usd_per_year": 85000,
+    "ocean": {
+      "openness": 72,
+      "conscientiousness": 88,
+      "extraversion": 68,
+      "agreeableness": 50,
+      "neuroticism": 33
+    },
+    "values": [
+      "ambition",
+      "luxury",
+      "family"
+    ],
+    "pain_points": [
+      "high pressure",
+      "long hours",
+      "work-life balance"
+    ],
+    "buying_behavior": "Buys premium and luxury brands, valuing exclusivity, service, and time savings.",
+    "id": 72
+  },
+  {
+    "name": "Tariq Hassan",
+    "age": 26,
+    "gender": "male",
+    "country": "Egypt",
+    "job": "Ride-share driver",
+    "income_usd_per_year": 6000,
+    "ocean": {
+      "openness": 58,
+      "conscientiousness": 52,
+      "extraversion": 70,
+      "agreeableness": 60,
+      "neuroticism": 54
+    },
+    "values": [
+      "hustle",
+      "freedom",
+      "family support"
+    ],
+    "pain_points": [
+      "rising fuel prices",
+      "app commissions",
+      "traffic"
+    ],
+    "buying_behavior": "Seeks the cheapest functional options and frequently buys second-hand to save.",
+    "id": 73
+  },
+  {
+    "name": "Esperanza Quispe",
+    "age": 71,
+    "gender": "female",
+    "country": "Bolivia",
+    "job": "Retired market vendor",
+    "income_usd_per_year": 3000,
+    "ocean": {
+      "openness": 35,
+      "conscientiousness": 68,
+      "extraversion": 50,
+      "agreeableness": 78,
+      "neuroticism": 52
+    },
+    "values": [
+      "tradition",
+      "family",
+      "frugality"
+    ],
+    "pain_points": [
+      "low income",
+      "health problems",
+      "limited mobility"
+    ],
+    "buying_behavior": "Buys only what is necessary at local markets, bargaining for the best price.",
+    "id": 74
+  },
+  {
+    "name": "David Mwangi",
+    "age": 40,
+    "gender": "male",
+    "country": "Kenya",
+    "job": "Tech startup founder",
+    "income_usd_per_year": 38000,
+    "ocean": {
+      "openness": 90,
+      "conscientiousness": 74,
+      "extraversion": 78,
+      "agreeableness": 52,
+      "neuroticism": 44
+    },
+    "values": [
+      "innovation",
+      "impact",
+      "growth"
+    ],
+    "pain_points": [
+      "funding access",
+      "talent retention",
+      "infrastructure gaps"
+    ],
+    "buying_behavior": "Adopts new technologies early and invests in tools that scale his business.",
+    "id": 75
+  },
+  {
+    "name": "Renata Oliveira",
+    "age": 17,
+    "gender": "female",
+    "country": "Brazil",
+    "job": "High school student",
+    "income_usd_per_year": 600,
+    "ocean": {
+      "openness": 85,
+      "conscientiousness": 48,
+      "extraversion": 75,
+      "agreeableness": 62,
+      "neuroticism": 60
+    },
+    "values": [
+      "self-expression",
+      "friendship",
+      "social causes"
+    ],
+    "pain_points": [
+      "limited allowance",
+      "peer pressure",
+      "body image"
+    ],
+    "buying_behavior": "Heavily influenced by social media trends and influencers when choosing what to buy.",
+    "id": 76
+  },
+  {
+    "name": "Oleksandr Kovalenko",
+    "age": 34,
+    "gender": "male",
+    "country": "Ukraine",
+    "job": "Freelance web developer",
+    "income_usd_per_year": 42000,
+    "ocean": {
+      "openness": 82,
+      "conscientiousness": 74,
+      "extraversion": 38,
+      "agreeableness": 55,
+      "neuroticism": 48
+    },
+    "values": [
+      "independence",
+      "craftsmanship",
+      "continuous learning"
+    ],
+    "pain_points": [
+      "unstable client payments",
+      "frequent power outages disrupting work",
+      "currency fluctuations"
+    ],
+    "buying_behavior": "Researches specs extensively online and waits for sales before purchasing tech gear.",
+    "id": 77
+  },
+  {
+    "name": "Aigerim Nurlanovna",
+    "age": 27,
+    "gender": "female",
+    "country": "Kazakhstan",
+    "job": "Marketing specialist",
+    "income_usd_per_year": 18000,
+    "ocean": {
+      "openness": 71,
+      "conscientiousness": 63,
+      "extraversion": 76,
+      "agreeableness": 68,
+      "neuroticism": 42
+    },
+    "values": [
+      "social status",
+      "family",
+      "creativity"
+    ],
+    "pain_points": [
+      "limited local brand availability",
+      "high shipping costs from abroad",
+      "balancing work and social expectations"
+    ],
+    "buying_behavior": "Heavily influenced by Instagram trends and peer recommendations, often buying impulsively.",
+    "id": 78
+  },
+  {
+    "name": "Marek Nowak",
+    "age": 52,
+    "gender": "male",
+    "country": "Poland",
+    "job": "Factory shift supervisor",
+    "income_usd_per_year": 24000,
+    "ocean": {
+      "openness": 34,
+      "conscientiousness": 81,
+      "extraversion": 45,
+      "agreeableness": 58,
+      "neuroticism": 39
+    },
+    "values": [
+      "stability",
+      "hard work",
+      "providing for family"
+    ],
+    "pain_points": [
+      "rising cost of living",
+      "physical fatigue from shift work",
+      "slow career progression"
+    ],
+    "buying_behavior": "Prefers trusted, durable brands and avoids risky new products, comparing prices carefully.",
+    "id": 79
+  },
+  {
+    "name": "Daria Popescu",
+    "age": 19,
+    "gender": "female",
+    "country": "Romania",
+    "job": "University student",
+    "income_usd_per_year": 6000,
+    "ocean": {
+      "openness": 88,
+      "conscientiousness": 47,
+      "extraversion": 72,
+      "agreeableness": 65,
+      "neuroticism": 61
+    },
+    "values": [
+      "self-expression",
+      "friendship",
+      "environmental awareness"
+    ],
+    "pain_points": [
+      "tight student budget",
+      "pressure to keep up with trends",
+      "uncertainty about future career"
+    ],
+    "buying_behavior": "Hunts for discounts, secondhand options and student deals while following influencer hauls.",
+    "id": 80
+  },
+  {
+    "name": "Rustam Ismoilov",
+    "age": 41,
+    "gender": "male",
+    "country": "Uzbekistan",
+    "job": "Small grocery shop owner",
+    "income_usd_per_year": 13000,
+    "ocean": {
+      "openness": 45,
+      "conscientiousness": 70,
+      "extraversion": 60,
+      "agreeableness": 72,
+      "neuroticism": 35
+    },
+    "values": [
+      "community",
+      "honesty",
+      "entrepreneurship"
+    ],
+    "pain_points": [
+      "thin profit margins",
+      "unreliable suppliers",
+      "limited access to credit"
+    ],
+    "buying_behavior": "Negotiates hard with wholesalers and prioritizes bulk value over brand prestige.",
+    "id": 81
+  },
+  {
+    "name": "Elena Volkova",
+    "age": 63,
+    "gender": "female",
+    "country": "Russia",
+    "job": "Retired schoolteacher",
+    "income_usd_per_year": 7200,
+    "ocean": {
+      "openness": 52,
+      "conscientiousness": 78,
+      "extraversion": 40,
+      "agreeableness": 74,
+      "neuroticism": 55
+    },
+    "values": [
+      "tradition",
+      "education",
+      "frugality"
+    ],
+    "pain_points": [
+      "small pension",
+      "health concerns",
+      "distrust of online scams"
+    ],
+    "buying_behavior": "Shops at familiar local markets and relies on advice from trusted neighbors.",
+    "id": 82
+  },
+  {
+    "name": "Tomáš Dvořák",
+    "age": 29,
+    "gender": "male",
+    "country": "Czech Republic",
+    "job": "Remote UX designer",
+    "income_usd_per_year": 55000,
+    "ocean": {
+      "openness": 85,
+      "conscientiousness": 66,
+      "extraversion": 50,
+      "agreeableness": 60,
+      "neuroticism": 44
+    },
+    "values": [
+      "aesthetics",
+      "minimalism",
+      "work-life balance"
+    ],
+    "pain_points": [
+      "digital burnout",
+      "cluttered subscription costs",
+      "decision fatigue"
+    ],
+    "buying_behavior": "Invests in fewer high-quality, well-designed items after reading thorough reviews.",
+    "id": 83
+  },
+  {
+    "name": "Gulnara Saparova",
+    "age": 48,
+    "gender": "female",
+    "country": "Kyrgyzstan",
+    "job": "Nurse",
+    "income_usd_per_year": 9500,
+    "ocean": {
+      "openness": 48,
+      "conscientiousness": 83,
+      "extraversion": 52,
+      "agreeableness": 80,
+      "neuroticism": 50
+    },
+    "values": [
+      "caregiving",
+      "family health",
+      "reliability"
+    ],
+    "pain_points": [
+      "long working hours",
+      "limited medical supplies",
+      "modest salary"
+    ],
+    "buying_behavior": "Chooses practical, health-conscious products and sticks to brands she already trusts.",
+    "id": 84
+  },
+  {
+    "name": "Lukas Berg",
+    "age": 38,
+    "gender": "male",
+    "country": "Germany",
+    "job": "Remote software architect",
+    "income_usd_per_year": 95000,
+    "ocean": {
+      "openness": 76,
+      "conscientiousness": 85,
+      "extraversion": 33,
+      "agreeableness": 52,
+      "neuroticism": 30
+    },
+    "values": [
+      "efficiency",
+      "privacy",
+      "quality"
+    ],
+    "pain_points": [
+      "data privacy concerns",
+      "information overload",
+      "poor customer support experiences"
+    ],
+    "buying_behavior": "Conducts deep technical comparisons and pays premium for reliability and warranty.",
+    "id": 85
+  },
+  {
+    "name": "Ana Georgieva",
+    "age": 24,
+    "gender": "female",
+    "country": "Bulgaria",
+    "job": "Junior graphic designer",
+    "income_usd_per_year": 11000,
+    "ocean": {
+      "openness": 90,
+      "conscientiousness": 55,
+      "extraversion": 68,
+      "agreeableness": 63,
+      "neuroticism": 58
+    },
+    "values": [
+      "creativity",
+      "authenticity",
+      "sustainability"
+    ],
+    "pain_points": [
+      "low entry-level pay",
+      "expensive design software",
+      "creative self-doubt"
+    ],
+    "buying_behavior": "Supports indie and eco-friendly brands, willing to wait and save for ethical purchases.",
+    "id": 86
+  },
+  {
+    "name": "Bogdan Ionescu",
+    "age": 45,
+    "gender": "male",
+    "country": "Moldova",
+    "job": "Long-haul truck driver",
+    "income_usd_per_year": 15000,
+    "ocean": {
+      "openness": 30,
+      "conscientiousness": 72,
+      "extraversion": 48,
+      "agreeableness": 55,
+      "neuroticism": 42
+    },
+    "values": [
+      "self-reliance",
+      "practicality",
+      "providing"
+    ],
+    "pain_points": [
+      "time away from family",
+      "fuel price volatility",
+      "loneliness on the road"
+    ],
+    "buying_behavior": "Buys functional, rugged goods based on durability and word-of-mouth from fellow drivers.",
+    "id": 87
+  },
+  {
+    "name": "Sofia Mkrtchyan",
+    "age": 31,
+    "gender": "female",
+    "country": "Armenia",
+    "job": "Remote customer success manager",
+    "income_usd_per_year": 36000,
+    "ocean": {
+      "openness": 67,
+      "conscientiousness": 70,
+      "extraversion": 74,
+      "agreeableness": 78,
+      "neuroticism": 40
+    },
+    "values": [
+      "relationships",
+      "growth",
+      "optimism"
+    ],
+    "pain_points": [
+      "timezone juggling",
+      "limited local opportunities",
+      "feeling isolated remotely"
+    ],
+    "buying_behavior": "Asks her online community for recommendations and values brands with strong support.",
+    "id": 88
+  },
+  {
+    "name": "Janis Ozols",
+    "age": 58,
+    "gender": "male",
+    "country": "Latvia",
+    "job": "Carpenter",
+    "income_usd_per_year": 21000,
+    "ocean": {
+      "openness": 40,
+      "conscientiousness": 79,
+      "extraversion": 42,
+      "agreeableness": 62,
+      "neuroticism": 33
+    },
+    "values": [
+      "craftsmanship",
+      "tradition",
+      "independence"
+    ],
+    "pain_points": [
+      "seasonal income gaps",
+      "rising material costs",
+      "aging body"
+    ],
+    "buying_behavior": "Prefers proven tools and brands, buying based on durability rather than price or trends.",
+    "id": 89
+  },
+  {
+    "name": "Madina Tursunova",
+    "age": 22,
+    "gender": "female",
+    "country": "Tajikistan",
+    "job": "Unemployed recent graduate",
+    "income_usd_per_year": 2400,
+    "ocean": {
+      "openness": 62,
+      "conscientiousness": 50,
+      "extraversion": 58,
+      "agreeableness": 70,
+      "neuroticism": 68
+    },
+    "values": [
+      "family support",
+      "ambition",
+      "faith"
+    ],
+    "pain_points": [
+      "lack of job opportunities",
+      "financial dependence on parents",
+      "uncertain future"
+    ],
+    "buying_behavior": "Spends very cautiously on essentials only, comparing every price and seeking the cheapest option.",
+    "id": 90
+  },
+  {
+    "name": "Viktor Šimić",
+    "age": 67,
+    "gender": "male",
+    "country": "Serbia",
+    "job": "Retired engineer",
+    "income_usd_per_year": 10000,
+    "ocean": {
+      "openness": 58,
+      "conscientiousness": 75,
+      "extraversion": 44,
+      "agreeableness": 60,
+      "neuroticism": 47
+    },
+    "values": [
+      "knowledge",
+      "frugality",
+      "family legacy"
+    ],
+    "pain_points": [
+      "fixed pension income",
+      "keeping up with technology",
+      "health expenses"
+    ],
+    "buying_behavior": "Methodically researches and reads manuals, valuing repairability and long-term cost.",
+    "id": 91
+  },
+  {
+    "name": "Kateryna Bondar",
+    "age": 36,
+    "gender": "female",
+    "country": "Ukraine",
+    "job": "E-commerce business owner",
+    "income_usd_per_year": 68000,
+    "ocean": {
+      "openness": 80,
+      "conscientiousness": 82,
+      "extraversion": 70,
+      "agreeableness": 50,
+      "neuroticism": 52
+    },
+    "values": [
+      "independence",
+      "resilience",
+      "achievement"
+    ],
+    "pain_points": [
+      "logistics disruptions",
+      "cash flow management",
+      "high stress levels"
+    ],
+    "buying_behavior": "Makes fast data-driven decisions, prioritizing tools that boost productivity and ROI.",
+    "id": 92
+  },
+  {
+    "name": "Arman Bekov",
+    "age": 17,
+    "gender": "male",
+    "country": "Kazakhstan",
+    "job": "High school student",
+    "income_usd_per_year": 1200,
+    "ocean": {
+      "openness": 75,
+      "conscientiousness": 40,
+      "extraversion": 80,
+      "agreeableness": 58,
+      "neuroticism": 55
+    },
+    "values": [
+      "gaming",
+      "friendship",
+      "status among peers"
+    ],
+    "pain_points": [
+      "no personal income",
+      "strict parental controls",
+      "slow internet"
+    ],
+    "buying_behavior": "Saves allowance for gaming gear and follows YouTube and TikTok recommendations closely.",
+    "id": 93
+  },
+  {
+    "name": "Beatriz Santos",
+    "age": 33,
+    "gender": "female",
+    "country": "Portugal",
+    "job": "Remote content writer",
+    "income_usd_per_year": 33000,
+    "ocean": {
+      "openness": 83,
+      "conscientiousness": 60,
+      "extraversion": 55,
+      "agreeableness": 72,
+      "neuroticism": 50
+    },
+    "values": [
+      "freedom",
+      "creativity",
+      "travel"
+    ],
+    "pain_points": [
+      "irregular freelance income",
+      "client ghosting",
+      "isolation while working"
+    ],
+    "buying_behavior": "Reads detailed reviews and prefers flexible, subscription-based digital products.",
+    "id": 94
+  },
+  {
+    "name": "Nikolai Petrov",
+    "age": 71,
+    "gender": "male",
+    "country": "Belarus",
+    "job": "Retired factory worker",
+    "income_usd_per_year": 4800,
+    "ocean": {
+      "openness": 28,
+      "conscientiousness": 68,
+      "extraversion": 35,
+      "agreeableness": 65,
+      "neuroticism": 58
+    },
+    "values": [
+      "tradition",
+      "thrift",
+      "community"
+    ],
+    "pain_points": [
+      "very limited pension",
+      "mistrust of new products",
+      "declining health"
+    ],
+    "buying_behavior": "Buys only essentials at the lowest price and avoids anything unfamiliar or online.",
+    "id": 95
+  },
+  {
+    "name": "Selin Yıldız",
+    "age": 28,
+    "gender": "female",
+    "country": "Turkey",
+    "job": "Remote financial analyst",
+    "income_usd_per_year": 40000,
+    "ocean": {
+      "openness": 65,
+      "conscientiousness": 80,
+      "extraversion": 48,
+      "agreeableness": 54,
+      "neuroticism": 45
+    },
+    "values": [
+      "security",
+      "analysis",
+      "ambition"
+    ],
+    "pain_points": [
+      "currency inflation",
+      "balancing savings and lifestyle",
+      "long screen hours"
+    ],
+    "buying_behavior": "Analyzes cost-per-use and long-term value before committing to any significant purchase.",
+    "id": 96
+  },
+  {
+    "name": "Goran Petrović",
+    "age": 50,
+    "gender": "male",
+    "country": "North Macedonia",
+    "job": "Taxi driver",
+    "income_usd_per_year": 8500,
+    "ocean": {
+      "openness": 42,
+      "conscientiousness": 62,
+      "extraversion": 66,
+      "agreeableness": 60,
+      "neuroticism": 44
+    },
+    "values": [
+      "family",
+      "practicality",
+      "social connection"
+    ],
+    "pain_points": [
+      "rising fuel costs",
+      "competition from ride apps",
+      "unpredictable income"
+    ],
+    "buying_behavior": "Prefers affordable practical goods and trusts advice from friends over advertising.",
+    "id": 97
+  },
+  {
+    "name": "Liis Tamm",
+    "age": 40,
+    "gender": "female",
+    "country": "Estonia",
+    "job": "Remote product manager",
+    "income_usd_per_year": 78000,
+    "ocean": {
+      "openness": 78,
+      "conscientiousness": 83,
+      "extraversion": 58,
+      "agreeableness": 56,
+      "neuroticism": 36
+    },
+    "values": [
+      "innovation",
+      "efficiency",
+      "sustainability"
+    ],
+    "pain_points": [
+      "constant context switching",
+      "subscription overload",
+      "work-life boundaries"
+    ],
+    "buying_behavior": "Embraces early-adopter tech after reading expert reviews and trialing free versions first.",
+    "id": 98
+  },
+  {
+    "name": "Davit Gigauri",
+    "age": 26,
+    "gender": "male",
+    "country": "Georgia",
+    "job": "Barista and part-time musician",
+    "income_usd_per_year": 7000,
+    "ocean": {
+      "openness": 86,
+      "conscientiousness": 45,
+      "extraversion": 70,
+      "agreeableness": 68,
+      "neuroticism": 52
+    },
+    "values": [
+      "art",
+      "freedom",
+      "authenticity"
+    ],
+    "pain_points": [
+      "low and irregular wages",
+      "expensive music equipment",
+      "limited gig venues"
+    ],
+    "buying_behavior": "Buys secondhand instruments and gear, prioritizing passion purchases over practical needs.",
+    "id": 99
+  },
+  {
+    "name": "Margit Horváth",
+    "age": 55,
+    "gender": "female",
+    "country": "Hungary",
+    "job": "Office administrator",
+    "income_usd_per_year": 19000,
+    "ocean": {
+      "openness": 46,
+      "conscientiousness": 77,
+      "extraversion": 50,
+      "agreeableness": 70,
+      "neuroticism": 48
+    },
+    "values": [
+      "order",
+      "loyalty",
+      "family"
+    ],
+    "pain_points": [
+      "stagnant wages",
+      "caring for elderly parents",
+      "fear of job automation"
+    ],
+    "buying_behavior": "Sticks loyally to familiar brands and waits for trusted seasonal sales to purchase.",
+    "id": 100
+  }
+]

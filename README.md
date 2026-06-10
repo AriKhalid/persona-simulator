@@ -1,0 +1,74 @@
+# Persona Simulator 🎭
+
+Pitch your business idea to **100 AI personas** and see who would buy, who would ignore it, and why.
+
+```
+Idea: "A collapsible silicone cup for 12.99€"
+100 personas responded (92s)
+============================================================
+✅ Would buy      34 (34.0%)  ██████████████
+❌ Would ignore   57 (57.0%)  ███████████████████████
+🤔 Skeptical       9 ( 9.0%)  ████
+============================================================
+
+Top objections:
+  - The price is reasonable, but I'd want to check the silicone
+    quality in a store before buying...
+  - At 12.99€ it's a bit pricey when a regular cup works fine...
+
+Top buying reasons:
+  - As a nurse working long shifts, a compact dishwasher-safe cup
+    is practical for staying hydrated at work...
+```
+
+## Why?
+
+Real market validation is slow and expensive. This won't replace it — but it gives you
+**honest, diverse first reactions in 90 seconds** before you invest weeks into an idea.
+The personas are psychologically grounded (Big Five / OCEAN personality model) and span
+all ages, incomes, countries and jobs. Most of them will ignore your idea — just like
+real people do.
+
+## Quick Start
+
+```bash
+git clone https://github.com/YOUR_USERNAME/persona-simulator
+cd persona-simulator
+pip install -r requirements.txt
+cp .env.example .env          # add your Anthropic API key
+python run.py "Your idea here"
+```
+
+You bring your own [Anthropic API key](https://platform.claude.com/). A full run with
+100 personas uses Claude Haiku and costs roughly **$0.05–0.10**.
+
+## Options
+
+```bash
+python run.py "Your idea" --personas 30   # ask fewer personas (faster, cheaper)
+python run.py "Your idea" --html          # also write report.html with every reaction
+```
+
+Ideas can be written in any language — personas answer in the language of your idea.
+
+## How it works
+
+1. `personas.json` contains 100 pre-generated personas with name, age, country, job,
+   income, OCEAN personality scores, values, pain points and buying behavior.
+2. `run.py` sends your idea to every persona in parallel (`asyncio`, Claude Haiku,
+   structured JSON output). Each persona stays in character and decides:
+   **buy / ignore / skeptical** + a one-sentence reason.
+3. Results are aggregated into a terminal report (and optionally HTML).
+
+Want different personas? Run `python generate_personas.py` to regenerate the set
+(one-time, uses Claude Opus).
+
+## Limitations
+
+AI personas are a simulation, not a market study. Treat the output as a brainstorming
+partner that surfaces objections and angles you haven't considered — not as proof of
+demand. Validate winners with real humans.
+
+## License
+
+MIT
