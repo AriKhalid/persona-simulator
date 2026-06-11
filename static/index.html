@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Persona Simulator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-name">Persona&nbsp;Simulator</span>
+    </div>
+
+    <form id="pitch-form" class="pitch">
+      <input id="idea" class="pitch-input" type="text" autocomplete="off"
+             placeholder="Pitch an idea — e.g. “A foldable silicone cup for $12.99”">
+      <button id="pitch-btn" class="pitch-btn" type="submit">
+        <span class="pitch-btn-label">Pitch</span>
+      </button>
+    </form>
+
+    <div class="tally" id="tally" aria-live="polite">
+      <span class="tally-pill buy"><i></i><b id="t-buy">0</b> buy</span>
+      <span class="tally-pill skeptical"><i></i><b id="t-skeptical">0</b> unsure</span>
+      <span class="tally-pill ignore"><i></i><b id="t-ignore">0</b> pass</span>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <div class="room" id="room" aria-label="A room of 100 personas">
+      <div class="room-floor"></div>
+      <!-- figures injected by app.js -->
+    </div>
+
+    <div class="stage-hint" id="hint">
+      <p>100 people are waiting in the room.</p>
+      <p class="muted">Type an idea above and pitch it. Each one decides for themselves.</p>
+    </div>
+
+    <div class="progress" id="progress" hidden>
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </main>
+
+  <!-- Detail drawer -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" id="drawer-close" aria-label="Close">&times;</button>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+  <div class="drawer-scrim" id="drawer-scrim" hidden></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

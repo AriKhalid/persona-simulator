@@ -51,6 +51,24 @@ python run.py "Your idea" --html          # also write report.html with every re
 
 Ideas can be written in any language — personas answer in the language of your idea.
 
+## Visual Mode 🎬
+
+Prefer to *watch* the room react? Launch the web app:
+
+```bash
+pip install -r requirements.txt
+python server.py            # serves on http://127.0.0.1:8600
+```
+
+Open `http://127.0.0.1:8600`, type your idea, and 100 figures standing in a room light up
+one by one as each persona makes up their mind — green for buy, amber for unsure, grey for
+pass. A live tally counts the verdicts as they stream in. Click any figure to slide open
+their full profile (OCEAN personality, values, pain points) and read exactly why they
+decided the way they did.
+
+Under the hood it's the same engine as the CLI, streamed to the browser over
+Server-Sent Events (FastAPI + vanilla JS, no build step).
+
 ## How it works
 
 1. `personas.json` contains 100 pre-generated personas with name, age, country, job,
