@@ -2,11 +2,11 @@
 
 /* ---------- Isometric room geometry ---------- */
 const COLS_BY_MODE = { consumers: 10, investors: 5 };
-const TILE_W = 58;
-const TILE_H = 29;
-const WALL_H = 66;
-const ACTOR_W = 40;   // rendered character width
-const ACTOR_H = 78;   // approx character height (for top padding)
+const TILE_W = 70;
+const TILE_H = 44;    // higher camera angle (closer to 1.6:1) => rows separate more
+const WALL_H = 78;
+const ACTOR_W = 34;   // base character width (scaled by depth per actor)
+const ACTOR_H = 80;   // approx character height (for top padding)
 
 const isoX = (col, row) => (col - row) * TILE_W / 2;
 const isoY = (col, row) => (col + row) * TILE_H / 2;
@@ -152,11 +152,20 @@ async function buildRoom() {
   const poly = (pts) => pts.map((p) => `${p.x},${p.y}`).join(' ');
   walls.setAttribute('width', W);
   walls.setAttribute('height', H);
+  const rightWall = poly([cTop, cRight, { x: cRight.x, y: cRight.y - WALL_H }, { x: cTop.x, y: cTop.y - WALL_H }]);
+  const leftWall = poly([cTop, cLeft, { x: cLeft.x, y: cLeft.y - WALL_H }, { x: cTop.x, y: cTop.y - WALL_H }]);
   walls.innerHTML = `
-    <polygon points="${poly([cTop, cRight, { x: cRight.x, y: cRight.y - WALL_H }, { x: cTop.x, y: cTop.y - WALL_H }])}"
-             fill="#d8d2c4"/>
-    <polygon points="${poly([cTop, cLeft, { x: cLeft.x, y: cLeft.y - WALL_H }, { x: cTop.x, y: cTop.y - WALL_H }])}"
-             fill="#cbc4b4"/>`;
+    <defs>
+      <linearGradient id="wallR" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e6e0d1"/><stop offset="1" stop-color="#d4cdbb"/>
+      </linearGradient>
+      <linearGradient id="wallL" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#dad3c1"/><stop offset="1" stop-color="#c6bea9"/>
+      </linearGradient>
+    </defs>
+    <polygon points="${rightWall}" fill="url(#wallR)"/>
+    <polygon points="${leftWall}" fill="url(#wallL)"/>
+    <line x1="${cTop.x}" y1="${cTop.y}" x2="${cTop.x}" y2="${cTop.y - WALL_H}" stroke="rgba(20,22,26,.06)" stroke-width="1"/>`;
 
   floor.innerHTML = '';
   actors.innerHTML = '';
@@ -168,6 +177,15 @@ async function buildRoom() {
     const y = isoY(c, r) + offY;
     const depth = c + r;
 
+    // perspective: figures further back are a little smaller
+    const depthT = rows > 1 ? r / (rows - 1) : 1;
+    const scale = 0.74 + 0.26 * depthT;
+
+    // gentle deterministic jitter so the crowd doesn't line up in rigid columns
+    const hh = hash(persona.id * 31 + 5);
+    const jx = (hh % 15) - 7;
+    const jy = ((hh >> 4) % 9) - 3;
+
     const tile = document.createElement('div');
     tile.className = 'tile ' + ((c + r) % 2 ? 'a' : 'b');
     tile.style.width = TILE_W + 'px';
@@ -178,10 +196,10 @@ async function buildRoom() {
 
     const actor = document.createElement('div');
     actor.className = 'actor';
-    actor.style.width = ACTOR_W + 'px';
-    actor.style.left = x + 'px';
-    actor.style.top = (y + TILE_H / 2) + 'px';   // feet on tile center
-    actor.style.zIndex = String(depth + 10);
+    actor.style.width = (ACTOR_W * scale) + 'px';
+    actor.style.left = (x + jx) + 'px';
+    actor.style.top = (y + TILE_H / 2 + jy) + 'px';   // feet near tile center
+    actor.style.zIndex = String(depth * 2 + 10);
     actor.innerHTML = `<div class="emote"></div>${avatarSVG(persona)}`;
     actor.addEventListener('click', () => openDrawer(persona.id));
     actors.appendChild(actor);
