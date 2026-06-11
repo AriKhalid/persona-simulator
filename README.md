@@ -87,6 +87,12 @@ decided the way they did.
 Under the hood it's the same engine as the CLI, streamed to the browser over
 Server-Sent Events (FastAPI + vanilla JS, no build step).
 
+There are two front-ends, both backed by the same SSE stream:
+- **2D** (`/`) — an isometric "Habbo-style" room drawn with SVG + CSS.
+- **3D** (`/3d.html`) — the same room in real WebGL via Three.js, with
+  procedural low-poly characters you can orbit and zoom (no 3D assets, no
+  build step — Three.js is loaded from a CDN import map).
+
 ## How it works
 
 1. `personas.json` contains 100 pre-generated personas with name, age, country, job,
