@@ -11,9 +11,15 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
-      <span class="brand-mark"></span>
-      <span class="brand-name">Persona&nbsp;Simulator</span>
+    <div class="lead">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span class="brand-name">Persona&nbsp;Simulator</span>
+      </div>
+      <div class="modes" id="modes">
+        <button type="button" data-mode="consumers" class="active">100 Consumers</button>
+        <button type="button" data-mode="investors">Investors</button>
+      </div>
     </div>
 
     <form id="pitch-form" class="pitch">
@@ -25,16 +31,17 @@
     </form>
 
     <div class="tally" id="tally" aria-live="polite">
-      <span class="tally-pill buy"><i></i><b id="t-buy">0</b> buy</span>
-      <span class="tally-pill skeptical"><i></i><b id="t-skeptical">0</b> unsure</span>
-      <span class="tally-pill ignore"><i></i><b id="t-ignore">0</b> pass</span>
+      <span class="tally-pill buy"><i></i><b id="t-buy">0</b> <span id="l-buy">buy</span></span>
+      <span class="tally-pill skeptical"><i></i><b id="t-skeptical">0</b> <span id="l-skeptical">unsure</span></span>
+      <span class="tally-pill ignore"><i></i><b id="t-ignore">0</b> <span id="l-ignore">pass</span></span>
     </div>
   </header>
 
   <main class="stage" id="stage">
-    <div class="room" id="room" aria-label="A room of 100 personas">
-      <div class="room-floor"></div>
-      <!-- figures injected by app.js -->
+    <div class="room-inner" id="room-inner">
+      <svg class="walls" id="walls" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div class="floor" id="floor"></div>
+      <div class="actors" id="actors"></div>
     </div>
 
     <div class="stage-hint" id="hint">
@@ -47,7 +54,6 @@
     </div>
   </main>
 
-  <!-- Detail drawer -->
   <aside class="drawer" id="drawer" aria-hidden="true">
     <button class="drawer-close" id="drawer-close" aria-label="Close">&times;</button>
     <div class="drawer-body" id="drawer-body"></div>

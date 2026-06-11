@@ -31,11 +31,21 @@ DECISION_SCHEMA = {
     "additionalProperties": False,
 }
 
+# Decision enum stays buy/ignore/skeptical so colors and counts are shared; the
+# labels below are swapped per set (consumers buy, investors invest).
 EMOJI = {"buy": "✅", "ignore": "❌", "skeptical": "🤔"}
-LABEL = {"buy": "Would buy", "ignore": "Would ignore", "skeptical": "Skeptical"}
+LABELS = {
+    "consumers": {"buy": "Would buy", "ignore": "Would ignore", "skeptical": "Skeptical"},
+    "investors": {"buy": "Would invest", "ignore": "Pass", "skeptical": "Skeptical"},
+}
+
+SETS = {
+    "consumers": "personas.json",
+    "investors": "personas_investors.json",
+}
 
 
-def persona_system_prompt(p: dict) -> str:
+def consumer_system_prompt(p: dict) -> str:
     o = p["ocean"]
     return (
         "You are role-playing a consumer persona reacting to a product/business idea. "
@@ -56,15 +66,43 @@ def persona_system_prompt(p: dict) -> str:
     )
 
 
+def investor_system_prompt(p: dict) -> str:
+    return (
+        f"You ARE {p['name']}, {p['role']} at {p['firm']}. Evaluate the startup/business "
+        "idea below exactly as you publicly would, using your real, well-known investment "
+        "philosophy. Stay fully in character and in your own voice. Be honest and "
+        "contrarian where you genuinely would be — most pitches get a pass.\n\n"
+        f"Your thesis: {p['thesis']}\n"
+        f"You invest when: {p['looks_for']}\n"
+        f"You pass when: {p['passes_when']}\n"
+        f"Your voice: {p['voice']}\n\n"
+        "Decide using these exact JSON values: \"buy\" = you would invest, "
+        "\"ignore\" = you pass, \"skeptical\" = interested but with serious doubts. "
+        "Give one sharp sentence of reasoning in your own style, in the same language "
+        "as the idea."
+    )
+
+
+def system_prompt_for(persona: dict, mode: str) -> str:
+    return investor_system_prompt(persona) if mode == "investors" else consumer_system_prompt(persona)
+
+
+def load_personas(mode: str) -> list[dict]:
+    path = os.path.join(os.path.dirname(__file__), SETS[mode])
+    with open(path) as f:
+        return json.load(f)
+
+
 async def ask_persona(
-    client: AsyncAnthropic, sem: asyncio.Semaphore, persona: dict, idea: str
+    client: AsyncAnthropic, sem: asyncio.Semaphore, persona: dict, idea: str,
+    mode: str = "consumers"
 ) -> dict | None:
     async with sem:
         try:
             response = await client.messages.create(
                 model=MODEL,
                 max_tokens=300,
-                system=persona_system_prompt(persona),
+                system=system_prompt_for(persona, mode),
                 output_config={"format": {"type": "json_schema", "schema": DECISION_SCHEMA}},
                 messages=[{"role": "user", "content": f"The idea: {idea}"}],
             )
@@ -77,22 +115,26 @@ async def ask_persona(
         return result
 
 
-def print_report(idea: str, results: list[dict], failed: int, elapsed: float) -> None:
+def print_report(idea: str, results: list[dict], failed: int, elapsed: float,
+                 mode: str = "consumers") -> None:
+    label = LABELS[mode]
     total = len(results)
     counts = Counter(r["decision"] for r in results)
+    who = "investors" if mode == "investors" else "personas"
     print(f'\nIdea: "{idea}"')
-    print(f"{total} personas responded ({elapsed:.0f}s)"
+    print(f"{total} {who} responded ({elapsed:.0f}s)"
           + (f", {failed} failed" if failed else ""))
     print("=" * 60)
     for key in ("buy", "ignore", "skeptical"):
         n = counts.get(key, 0)
         pct = 100 * n / total if total else 0
         bar = "█" * round(pct / 2.5)
-        print(f"{EMOJI[key]} {LABEL[key]:<13} {n:>3} ({pct:4.1f}%)  {bar}")
+        print(f"{EMOJI[key]} {label[key]:<13} {n:>3} ({pct:4.1f}%)  {bar}")
     print("=" * 60)
 
-    for key, title in (("skeptical", "Top objections"), ("ignore", "Why people ignore it"),
-                       ("buy", "Top buying reasons")):
+    objections = "Top concerns" if mode == "investors" else "Why people ignore it"
+    for key, title in (("skeptical", "Top objections"), ("ignore", objections),
+                       ("buy", "Top reasons in favor")):
         reasons = [r["reason"] for r in results if r["decision"] == key]
         if reasons:
             print(f"\n{title}:")
@@ -100,18 +142,24 @@ def print_report(idea: str, results: list[dict], failed: int, elapsed: float) ->
                 print(f"  - {reason}")
 
 
-def write_html(idea: str, results: list[dict], path: str) -> None:
+def write_html(idea: str, results: list[dict], path: str, mode: str = "consumers") -> None:
+    label = LABELS[mode]
     counts = Counter(r["decision"] for r in results)
     total = len(results)
+
+    def who(p: dict) -> str:
+        if mode == "investors":
+            return f"{p['name']}<br><small>{p['role']}, {p['firm']}</small>"
+        return f"{p['name']}, {p['age']}, {p['country']}<br><small>{p['job']}</small>"
+
     rows = "\n".join(
         f"<tr><td>{EMOJI[r['decision']]}</td>"
-        f"<td>{r['persona']['name']}, {r['persona']['age']}, {r['persona']['country']}<br>"
-        f"<small>{r['persona']['job']}</small></td>"
+        f"<td>{who(r['persona'])}</td>"
         f"<td>{r['reason']}</td></tr>"
         for r in results
     )
     summary = " · ".join(
-        f"{EMOJI[k]} {LABEL[k]}: {counts.get(k, 0)} ({100 * counts.get(k, 0) / total:.0f}%)"
+        f"{EMOJI[k]} {label[k]}: {counts.get(k, 0)} ({100 * counts.get(k, 0) / total:.0f}%)"
         for k in ("buy", "ignore", "skeptical")
     )
     html = f"""<!doctype html><html><head><meta charset="utf-8">
@@ -135,41 +183,43 @@ def write_html(idea: str, results: list[dict], path: str) -> None:
 async def main() -> None:
     parser = argparse.ArgumentParser(description="Pitch your idea to 100 AI personas.")
     parser.add_argument("idea", help="Your product/business idea")
+    parser.add_argument("--set", dest="mode", choices=list(SETS), default="consumers",
+                        help="Which panel to pitch: consumers (100 people) or investors")
     parser.add_argument("--personas", type=int, default=100,
-                        help="How many personas to ask (default: 100)")
+                        help="How many to ask (default: 100, or the whole investor panel)")
     parser.add_argument("--html", action="store_true", help="Also write report.html")
     args = parser.parse_args()
 
     if not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("Error: ANTHROPIC_API_KEY not set. Copy .env.example to .env and add your key.")
 
-    personas_path = os.path.join(os.path.dirname(__file__), "personas.json")
-    with open(personas_path) as f:
-        personas = json.load(f)[: args.personas]
+    mode = args.mode
+    personas = load_personas(mode)[: args.personas]
 
-    print(f"Asking {len(personas)} personas about your idea...")
+    who = "investors" if mode == "investors" else "personas"
+    print(f"Asking {len(personas)} {who} about your idea...")
     start = time.monotonic()
     client = AsyncAnthropic(max_retries=5)
     sem = asyncio.Semaphore(MAX_CONCURRENT)
-    raw = await asyncio.gather(*(ask_persona(client, sem, p, args.idea) for p in personas))
+    raw = await asyncio.gather(*(ask_persona(client, sem, p, args.idea, mode) for p in personas))
     results = [r for r in raw if r is not None]
 
     # Second pass for rate-limited personas: wait for the limit window, go slower.
     failed = [p for p, r in zip(personas, raw) if r is None]
     if failed:
-        print(f"Retrying {len(failed)} rate-limited personas in 30s...")
+        print(f"Retrying {len(failed)} rate-limited {who} in 30s...")
         await asyncio.sleep(30)
         slow_sem = asyncio.Semaphore(3)
-        retry = await asyncio.gather(*(ask_persona(client, slow_sem, p, args.idea) for p in failed))
+        retry = await asyncio.gather(*(ask_persona(client, slow_sem, p, args.idea, mode) for p in failed))
         results += [r for r in retry if r is not None]
     elapsed = time.monotonic() - start
 
     if not results:
         sys.exit("All requests failed — check your API key and network.")
 
-    print_report(args.idea, results, len(personas) - len(results), elapsed)
+    print_report(args.idea, results, len(personas) - len(results), elapsed, mode)
     if args.html:
-        write_html(args.idea, results, os.path.join(os.path.dirname(__file__), "report.html"))
+        write_html(args.idea, results, os.path.join(os.path.dirname(__file__), "report.html"), mode)
 
 
 if __name__ == "__main__":

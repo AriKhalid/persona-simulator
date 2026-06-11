@@ -22,18 +22,16 @@ from fastapi.responses import StreamingResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 # Reuse the exact persona logic from the CLI so both stay in sync.
-from run import ask_persona, MODEL, MAX_CONCURRENT
+from run import ask_persona, load_personas, SETS, MODEL, MAX_CONCURRENT
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-PERSONAS_PATH = os.path.join(BASE_DIR, "personas.json")
 STATIC_DIR = os.path.join(BASE_DIR, "static")
 
 app = FastAPI(title="Persona Simulator — Visual Mode")
 
 
-def load_personas() -> list[dict]:
-    with open(PERSONAS_PATH) as f:
-        return json.load(f)
+def resolve_set(name: str) -> str:
+    return name if name in SETS else "consumers"
 
 
 def sse(event: str, data: dict) -> str:
@@ -42,17 +40,18 @@ def sse(event: str, data: dict) -> str:
 
 
 @app.get("/api/personas")
-async def get_personas(n: int = 100):
-    """Return the persona roster (without verdicts) so the room can be rendered."""
-    personas = load_personas()[:n]
+async def get_personas(n: int = 100, set: str = "consumers"):
+    """Return the panel roster (without verdicts) so the room can be rendered."""
+    personas = load_personas(resolve_set(set))[:n]
     # Strip nothing — the frontend wants the full profile for the detail drawer.
     return JSONResponse(personas)
 
 
 @app.get("/api/simulate")
-async def simulate(request: Request, idea: str, n: int = 100):
+async def simulate(request: Request, idea: str, n: int = 100, set: str = "consumers"):
     """Stream each persona's verdict as it arrives (Server-Sent Events)."""
-    personas = load_personas()[:n]
+    mode = resolve_set(set)
+    personas = load_personas(mode)[:n]
 
     async def event_stream():
         if not os.environ.get("ANTHROPIC_API_KEY"):
@@ -65,7 +64,7 @@ async def simulate(request: Request, idea: str, n: int = 100):
         start = time.monotonic()
 
         async def worker(persona: dict):
-            result = await ask_persona(client, sem, persona, idea)
+            result = await ask_persona(client, sem, persona, idea, mode)
             await queue.put((persona, result))
 
         tasks = [asyncio.create_task(worker(p)) for p in personas]

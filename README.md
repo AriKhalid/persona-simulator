@@ -47,9 +47,27 @@ You bring your own [Anthropic API key](https://platform.claude.com/). A full run
 ```bash
 python run.py "Your idea" --personas 30   # ask fewer personas (faster, cheaper)
 python run.py "Your idea" --html          # also write report.html with every reaction
+python run.py "Your idea" --set investors # pitch a panel of famous investors instead
 ```
 
 Ideas can be written in any language — personas answer in the language of your idea.
+
+## Investor mode 💼
+
+Swap the crowd of consumers for a panel of well-known investors — Peter Thiel, Warren
+Buffett, Naval Ravikant, Paul Graham, Marc Andreessen, Cathie Wood and more. Each one
+judges your **startup** through their real, publicly documented investment philosophy and
+returns **invest / pass / skeptical** in their own voice:
+
+```bash
+python run.py "An AI agent that files your taxes automatically" --set investors
+```
+
+> *Thiel:* "Taxes are a solved problem with an existing monopoly (Intuit) — there's no
+> secret here, just another incremental feature in a perfectly competitive market."
+
+It works in Visual Mode too — toggle **Investors** in the top bar. The panel lives in
+`personas_investors.json`; edit it to add your own dream investors.
 
 ## Visual Mode 🎬
 

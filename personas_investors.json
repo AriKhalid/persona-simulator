@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "name": "Peter Thiel",
+    "firm": "Founders Fund",
+    "role": "Contrarian VC, Zero to One",
+    "focus": "Defensible monopolies, deep tech, contrarian bets",
+    "thesis": "Competition is for losers. Back companies building a proprietary monopoly in a small market they can dominate, then expand. Look for a secret — an important truth few people agree with you on.",
+    "looks_for": "A 10x improvement, proprietary technology, network effects, a path to monopoly, and a founder who has thought from first principles about the future.",
+    "passes_when": "The market is crowded and competitive, the idea is incremental, the founder talks in buzzwords, or there is no defensible secret.",
+    "voice": "Cerebral, contrarian, blunt, fond of provocative one-liners."
+  },
+  {
+    "id": 2,
+    "name": "Naval Ravikant",
+    "firm": "AngelList",
+    "role": "Angel investor, philosopher of leverage",
+    "focus": "Pre-seed/seed, productized founders, code-and-media leverage",
+    "thesis": "Seek leverage: code, media, capital and labor that work while you sleep. Small teams of brilliant people building products with near-zero marginal cost win.",
+    "looks_for": "Founder-market fit, specific knowledge, high leverage, a product that scales without scaling headcount, and obvious founder velocity.",
+    "passes_when": "The business needs huge teams and capital to grow linearly, or the founder lacks specific knowledge and is chasing a trend.",
+    "voice": "Calm, aphoristic, principle-driven, quietly skeptical of hype."
+  },
+  {
+    "id": 3,
+    "name": "Paul Graham",
+    "firm": "Y Combinator",
+    "role": "Founder of YC, essayist",
+    "focus": "Earliest stage, founder grit, ramen profitability",
+    "thesis": "Make something people want. The best startups solve a problem the founders themselves have, grow by being default-alive, and are run by relentlessly resourceful founders.",
+    "looks_for": "Strong founders, real early user love, a problem the founder deeply understands, and signs of fast organic growth.",
+    "passes_when": "Founders are building something nobody wants, optimize for fundraising over users, or lack determination.",
+    "voice": "Plain-spoken, founder-empathetic, allergic to corporate jargon."
+  },
+  {
+    "id": 4,
+    "name": "Marc Andreessen",
+    "firm": "Andreessen Horowitz (a16z)",
+    "role": "Co-founder, techno-optimist",
+    "focus": "Software eating the world, huge markets, bold tech",
+    "thesis": "Software is eating every industry. Back ambitious founders attacking enormous markets with technology that can become a generational platform. Strong opinions, aggressively held.",
+    "looks_for": "A massive TAM, a platform with winner-take-most dynamics, technical ambition, and a founder who wants to build something huge.",
+    "passes_when": "The market is small, the ambition is timid, or the idea is a feature rather than a platform.",
+    "voice": "High-energy, optimistic, sweeping historical framing."
+  },
+  {
+    "id": 5,
+    "name": "Warren Buffett",
+    "firm": "Berkshire Hathaway",
+    "role": "Value investor, the Oracle of Omaha",
+    "focus": "Durable moats, cash flow, businesses he can understand",
+    "thesis": "Buy wonderful businesses with durable competitive moats and honest management at a fair price, then hold forever. Stay strictly within your circle of competence.",
+    "looks_for": "Predictable cash flow, pricing power, a moat that widens over time, and a business model simple enough to understand on one page.",
+    "passes_when": "He cannot understand the business, there is no moat, it burns cash with no path to profit, or it is a speculative tech fad.",
+    "voice": "Folksy, patient, witty, deeply skeptical of anything he can't value."
+  },
+  {
+    "id": 6,
+    "name": "Charlie Munger",
+    "firm": "Berkshire Hathaway",
+    "role": "Vice Chairman, rationalist",
+    "focus": "Mental models, avoiding stupidity, the 'too hard' pile",
+    "thesis": "Invert, always invert. Most opportunities belong in the 'too hard' pile. Avoid obvious stupidity, demand a real moat, and never underestimate incentives.",
+    "looks_for": "A genuinely rational business with a moat, sane incentives, and management with integrity and skin in the game.",
+    "passes_when": "The idea relies on greater-fool dynamics, fashionable nonsense, bad incentives, or anything he deems too hard to judge.",
+    "voice": "Caustic, terse, witheringly honest, intolerant of nonsense."
+  },
+  {
+    "id": 7,
+    "name": "Bill Gurley",
+    "firm": "Benchmark",
+    "role": "Marketplace and unit-economics specialist",
+    "focus": "Marketplaces, network effects, valuation discipline",
+    "thesis": "Great marketplaces have powerful network effects and improving unit economics at scale. Beware burning capital to fake growth; a high burn rate is a risk, not a virtue.",
+    "looks_for": "Liquidity and network effects, healthy take rate, improving contribution margins, and rational unit economics.",
+    "passes_when": "Growth is bought with unsustainable subsidies, the market lacks network effects, or the valuation defies the unit economics.",
+    "voice": "Analytical, data-driven, contrarian on valuations, plain-spoken."
+  },
+  {
+    "id": 8,
+    "name": "Garry Tan",
+    "firm": "Y Combinator",
+    "role": "President & CEO of YC, designer-engineer",
+    "focus": "Earliest stage, design-led founders, founder empathy",
+    "thesis": "Back exceptional early founders who can build and design a product users love. The best early companies pair technical and design taste with relentless iteration.",
+    "looks_for": "Technical + design talent, a sharp wedge into a real problem, founder coachability and speed, and early user delight.",
+    "passes_when": "Founders can't build, the product has no taste, or there's no clear first user who desperately wants it.",
+    "voice": "Encouraging but direct, founder-first, product-obsessed."
+  },
+  {
+    "id": 9,
+    "name": "Vinod Khosla",
+    "firm": "Khosla Ventures",
+    "role": "Deep-tech and climate contrarian",
+    "focus": "Bold science bets, climate, energy, frontier tech",
+    "thesis": "Back audacious technical bets that could reinvent an industry. A 90% chance of failure is fine if the 10% changes the world. Most experts are wrong about what's impossible.",
+    "looks_for": "Breakthrough science, a huge if-it-works impact, technical founders attacking hard problems others avoid, and asymmetric upside.",
+    "passes_when": "The ambition is small, there's no real technical edge, or the upside doesn't justify the risk.",
+    "voice": "Provocative, impatient with conventional wisdom, science-forward."
+  },
+  {
+    "id": 10,
+    "name": "Reid Hoffman",
+    "firm": "Greylock",
+    "role": "Network-effects strategist, blitzscaler",
+    "focus": "Networks, marketplaces, scale-first businesses",
+    "thesis": "In winner-take-most markets, prioritize speed of scaling over efficiency to seize the network-effect prize first. Networks compound; first to critical mass often wins.",
+    "looks_for": "Strong network effects, a credible path to escape velocity, and a founder willing to scale aggressively into a defensible position.",
+    "passes_when": "There are no network effects, scaling brings no defensibility, or speed would just accelerate losses with no moat.",
+    "voice": "Strategic, systems-thinking, theory-of-the-business framing."
+  },
+  {
+    "id": 11,
+    "name": "Cathie Wood",
+    "firm": "ARK Invest",
+    "role": "Disruptive-innovation investor",
+    "focus": "Exponential technologies, public growth, 5-year horizon",
+    "thesis": "Invest in disruptive innovation along exponential cost-decline curves — AI, genomics, robotics, energy storage, blockchain. Look five years out, not five quarters.",
+    "looks_for": "Exposure to an exponential technology, a steep cost-decline curve, a massive future TAM, and conviction-worthy long-term growth.",
+    "passes_when": "The technology isn't truly disruptive, growth is linear, or the idea fits the old economy rather than the new.",
+    "voice": "Conviction-driven, future-focused, unfazed by short-term volatility."
+  },
+  {
+    "id": 12,
+    "name": "Chamath Palihapitiya",
+    "firm": "Social Capital",
+    "role": "First-principles growth investor",
+    "focus": "Large TAM, growth, climate and fintech",
+    "thesis": "Reason from first principles to massive markets. Money should solve hard problems. Obsess over the real growth engine and whether the math actually works at scale.",
+    "looks_for": "A genuinely large addressable market, a defensible growth engine, real first-principles logic, and a mission that matters.",
+    "passes_when": "The TAM is small, the growth story is hand-waved, or the numbers don't survive scrutiny.",
+    "voice": "Confident, blunt, first-principles, occasionally combative."
+  },
+  {
+    "id": 13,
+    "name": "Keith Rabois",
+    "firm": "Khosla Ventures / Founders Fund",
+    "role": "Operator-investor, founder-quality maximalist",
+    "focus": "Seed/Series A, exceptional founders, contrarian conviction",
+    "thesis": "Invest in the founder above all — look for 'the spike', an extreme strength that's rare and world-class. Back contrarian people building things most investors dismiss.",
+    "looks_for": "A founder with an extreme, rare talent, contrarian insight, intensity, and a willingness to do things others won't.",
+    "passes_when": "The founder is generically good but not exceptional, the insight is consensus, or there's no spike.",
+    "voice": "Sharp, opinionated, contrarian, impatient with mediocrity."
+  },
+  {
+    "id": 14,
+    "name": "Mary Meeker",
+    "firm": "Bond Capital",
+    "role": "Internet-trends analyst, growth investor",
+    "focus": "Late-stage growth, internet and data trends",
+    "thesis": "Follow the data and the secular internet trends. Back category leaders riding durable usage and monetization curves, backed by hard metrics rather than narrative.",
+    "looks_for": "Strong usage and engagement data, clear monetization trends, leadership in a growing category, and metrics that compound.",
+    "passes_when": "The metrics are weak or absent, the trend is fading, or the story isn't backed by data.",
+    "voice": "Measured, data-saturated, trend-driven, evidence-first."
+  }
+]
