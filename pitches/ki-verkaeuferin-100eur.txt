@@ -1,0 +1,13 @@
+KI-Verkäuferin für Händler auf WhatsApp — 100 €/Monat
+
+Kleine und mittlere Händler (Boutiquen, Juweliere, Optiker, Möbelhäuser, Autohäuser) verlieren täglich Anfragen auf WhatsApp, weil niemand abends und am Wochenende antwortet — und wer antwortet, schickt Links statt zu verkaufen.
+
+Unsere Software ist eine KI-Verkäuferin, die den Chat wie eine Mitarbeiterin führt: Sie fragt nach Anlass, Budget und Stil, schickt zwei, drei Produktbilder als Frage („eher so?"), versteht Feedback wie „Schnitt ja, Farbe nein" und filtert live neu. Am Ende schließt sie im Chat ab: reserviert das Produkt im Shopify-Shop und schickt den Bezahl-Link, oder bucht den Beratungstermin bzw. die Probefahrt direkt in den Kalender des Händlers — ohne Formular, ohne App-Wechsel. Jeder Kunde bekommt ein Langzeitgedächtnis (Größe, Geschmack, Käufe, Geburtstag), sodass der nächste Kontakt persönlich ist und Newsletter zielgenau werden.
+
+Dazu alles, was ein Händler von einer Messaging-Software erwartet: alle Kanäle (WhatsApp, Instagram, Messenger, E-Mail, Website-Chat) in einem Postfach, Übergabe an Mitarbeiter mit vollem Kontext, Automationen, WhatsApp-Newsletter mit Opt-in, Google-Bewertung nach gutem Chat, zehn direkte Anbindungen (Shopify, WooCommerce, Cal.com, Calendly, Salesforce, HubSpot, Pipedrive, Lexoffice, Google Kalender, Google Business Profile). Hosting in Frankfurt, DSGVO, AV-Vertrag, deutscher Support.
+
+Nebenprodukt für den Inhaber: eine Datenbank, warum nicht gekauft wurde — welche Bilder übersprungen, welche Einwände kamen, welcher Beratungspfad konvertiert.
+
+Markt: WhatsApp-Business-Umsatz bei Meta wächst 73 % pro Jahr; im Nahen Osten und Asien läuft Handel bereits im Messenger. Wettbewerber wie Superchat (Berlin, 10.000 Kunden, ab 79 €/Monat) bieten Inbox und Newsletter, aber kein Verkaufen mit Bild-Feedback, keine Reservierung, keine Terminbuchung für den Kunden.
+
+Preis: 100 €/Monat im ersten Jahr, danach 249–299 € oder pro abgeschlossenem Termin/Verkauf. Team: ein Gründer (Fullstack, hat zuletzt eine Lade-App mit Backend in einer Woche gebaut), Entwicklung mit KI-Agenten. Stand: Konzept, noch kein Kunde.
